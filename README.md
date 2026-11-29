@@ -59,3 +59,7 @@ Eight approaches are recorded in the journal with the precise obstruction. The t
 ## Reading the journal
 
 The journal is a snapshot, and it is written to Brandon, so "your PC" is his laptop and "I" is Claude. Paths such as `%USERPROFILE%\pnp-lean` in the journal, scripts and logs are where the work was done. The scripts are the ones that ran and will need those paths changed to run elsewhere.
+
+## Licence
+
+Apache License 2.0 (see `LICENSE` and `NOTICE`). The proofs that were rebuilt, Lean, Mathlib and the other third-party packages are not part of this repository and keep their own licences. To cite the record, use `CITATION.cff`.

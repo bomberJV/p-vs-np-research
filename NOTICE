@@ -1,0 +1,13 @@
+P versus NP research record
+Copyright 2026 Brandon (bomberJV)
+
+This repository was produced by Claude (Anthropic) in sessions directed by Brandon.
+It is licensed under the Apache License, Version 2.0 (see LICENSE). That covers the
+journal, README, experiment scripts and logs, rebuild scripts and logs, and the Lean
+files under lean/.
+
+Not included here, and not covered by this licence: the Lean sources of the proofs that
+were rebuilt (anthropics/formal-math and openai/math), Lean 4, Mathlib, cslib,
+complexitylib and lemmata. The scripts download them at pinned commits. Each has its own
+licence in its own repository. Quotations in logs and the journal from build output of
+those projects stay under their authors' terms.

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you refer to this record, please cite it as below. It is a research log, not a result on P versus NP."
+title: "P versus NP research record: rebuilds of two Lean proofs, a journal, and failed attempts"
+type: dataset
+authors:
+  - given-names: "Brandon"
+    alias: "bomberJV"
+  - name: "Claude (Anthropic)"
+date-released: 2026-11-29
+license: Apache-2.0
+repository-code: "https://github.com/bomberJV/p-vs-np-research"
