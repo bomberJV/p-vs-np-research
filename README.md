@@ -14,7 +14,7 @@ Everything here was produced by Claude in sessions directed by Brandon. **No hum
 | Rebuilds of four AI-lab Lean proofs | Scripts and full logs from rebuilding them from source on one Windows laptop | [`repro/`](repro/) |
 | One machine-checked statement | A 16-case identity in core Lean | [`lean/pnp/`](lean/pnp/) |
 | Minimal workspace for OpenAI's proofs | Lake workspace and statement-comparison script | [`lean/openai-minimal-workspace/`](lean/openai-minimal-workspace/) |
-| Experiment scripts | Not in the repository yet | [`experiments/`](experiments/) |
+| Experiment scripts | The Python scripts and logs behind the computed claims | [`experiments/`](experiments/) |
 
 ## Rebuilds
 
@@ -24,11 +24,12 @@ In October and November 2026 Anthropic and OpenAI each published AI-written, Lea
 | --- | --- | --- | --- | --- |
 | Anthropic, ETH | `anthropics/formal-math` at `db8472e`, Lean 4.33.1 | 9,768 jobs, exit 0 | `propext`, `Classical.choice`, `Quot.sound` | Passed, 1,050 modules |
 | Anthropic, VP ≠ VNP | same commit | 9,032 jobs, exit 0 | same three | Passed, 323 modules |
-| OpenAI, ETH | `openai/math` at `3344da5`, Lean 4.34.1 | 12,014 jobs, exit 0 | same three | Running when this was committed |
-| OpenAI, VP ≠ VNP | same commit | 12,173 jobs, exit 0 | same three | Running when this was committed |
+| OpenAI, ETH | `openai/math` at `3344da5`, Lean 4.34.1 | 12,014 jobs, exit 0 | same three | No verdict |
+| OpenAI, VP ≠ VNP | same commit | 12,173 jobs, exit 0 | same three | No verdict |
 
 "Rebuilt" means that Lean accepted the proofs on a second machine. It does not mean the results are verified:
 
+- **The OpenAI replays gave no verdict.** They started at 01:53 on 29 November and the laptop restarted at 09:20 before the script recorded an exit code for either. The ETH replay was cut off with about 2,290 of 3,091 modules listed. The VP ≠ VNP replay had listed all 3,247 modules and ended, but a listed module with no recorded exit code is not a pass.
 - **Same kernel.** The replays use the Lean kernel that compiled the files. No independent kernel has run, and neither lab's Comparator check has run here, because both need Linux tools.
 - **Precompiled Mathlib.** Mathlib came from the build cache and was not rebuilt.
 - **Statements read by one reader.** Nothing mechanical confirms that the Lean statements say what the papers say. Claude read the statement files and found no loophole.

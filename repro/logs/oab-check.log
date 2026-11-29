@@ -1,0 +1,8 @@
+﻿=== OAB CHECK RUN 2026-11-29T01:53:43.8490565-05:00 openai/math 3344da59991ed94f9ba711217b29c1d760badfa6 LEAN_NUM_THREADS=5
+oleans under OAI\Algorithms\SubexponentialSAT: 3091
+oleans under OAI\Computability: 3189
+oleans built in cslib: 13
+oleans built in complexitylib: 14
+oleans built in lemmata: 31
+START eth prefixes=OAI.Algorithms.SubexponentialSAT at=01:53:44
+START vpvnp prefixes=OAI.Computability.VPVNP OAI.Computability.BinPacking Cslib Complexity Lemmata at=01:53:44

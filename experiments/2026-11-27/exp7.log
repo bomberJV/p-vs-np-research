@@ -1,0 +1,6 @@
+perfect matchings of Q3: 9
+span dimension of the 144 candidate tensors: 62 ; residual of B: 2.828e+00
+  family delta only              :   9 tensors, residual 3.651e+00
+  family epsilon only            :   9 tensors, residual 3.651e+00
+  family even number of epsilons :  72 tensors, residual 2.828e+00
+cut ranks of B across the three axes: [np.int64(16), np.int64(16), np.int64(16)]

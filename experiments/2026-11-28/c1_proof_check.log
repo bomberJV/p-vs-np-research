@@ -1,0 +1,69 @@
+0. The transform is 2^-lam times the quaternary Krawtchouk eigenmatrix (exact, lam <= 14)
+    True
+1. Lemma 1: every pair of interval zero sets has the generic dimension (exhaustive)
+    lam=1: 16 pairs, exceptions: 0
+    lam=2: 49 pairs, exceptions: 0
+    lam=3: 121 pairs, exceptions: 0
+    lam=4: 256 pairs, exceptions: 0
+    lam=5: 484 pairs, exceptions: 0
+    lam=6: 841 pairs, exceptions: 0
+    lam=7: 1369 pairs, exceptions: 0
+    lam=8: 2116 pairs, exceptions: 0
+    lam=9: 3136 pairs, exceptions: 0
+    lam=10: 4489 pairs, exceptions: 0
+    lam=11: 6241 pairs, exceptions: 0
+    lam=12: 8464 pairs, exceptions: 0
+2. Lemma 2: swap not in {f=0 on I} + {h=0 on J} when |I|+|J| >= lam+2 (exhaustive);
+   and it IS in the sum for every pair with |I|+|J| = lam+1
+    lam=1: 5 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=2: 15 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=3: 35 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=4: 70 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=5: 126 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=6: 210 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=7: 330 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=8: 495 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=9: 715 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+    lam=10: 1001 pairs with |I|+|J| >= lam+2, swap inside the sum: 0; pairs at lam+1 where it is not inside: 0
+3. The window decomposition, exact rational arithmetic
+    lam=2: 3 pieces independent: True; cost of decomposition 49; M=36; log2/lam: M 2.585, decomposition 2.807, seed 2.807; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=3: 4 pieces independent: True; cost of decomposition 370; M=243; log2/lam: M 2.642, decomposition 2.844, seed 2.844; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=4: 5 pieces independent: True; cost of decomposition 4489; M=2916; log2/lam: M 2.877, decomposition 3.033, seed 3.033; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=5: 6 pieces independent: True; cost of decomposition 31759; M=21870; log2/lam: M 2.883, decomposition 2.991, seed 3.057; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=6: 7 pieces independent: True; cost of decomposition 481636; M=291600; log2/lam: M 3.026, decomposition 3.146, seed 3.146; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=7: 8 pieces independent: True; cost of decomposition 3864508; M=2066715; log2/lam: M 2.997, decomposition 3.126, seed 3.162; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=8: 9 pieces independent: True; cost of decomposition 55636681; M=32148900; log2/lam: M 3.117, decomposition 3.216, seed 3.216; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=9: 10 pieces independent: True; cost of decomposition 416960434; M=200884698; log2/lam: M 3.065, decomposition 3.182, seed 3.228; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=10: 11 pieces independent: True; cost of decomposition 6357670225; M=3486784401; log2/lam: M 3.170, decomposition 3.257, seed 3.264; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=11: 12 pieces independent: True; cost of decomposition 46235865460; M=19887585102; log2/lam: M 3.110, decomposition 3.221, seed 3.274; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=12: 13 pieces independent: True; cost of decomposition 593767336969; M=282429536481; log2/lam: M 3.170, decomposition 3.259, seed 3.300; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=13: 14 pieces independent: True; cost of decomposition 5256054260188; M=1994440677372; log2/lam: M 3.143, decomposition 3.251, seed 3.307; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=14: 15 pieces independent: True; cost of decomposition 57008736470569; M=22876792454961; log2/lam: M 3.170, decomposition 3.264, seed 3.327; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=15: 16 pieces independent: True; cost of decomposition 611590412226520; M=201937118583915; log2/lam: M 3.168, decomposition 3.275, seed 3.334; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=16: 17 pieces independent: True; cost of decomposition 5644355521913476; M=2112629754549600; log2/lam: M 3.182, decomposition 3.270, seed 3.350; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=20: 21 pieces independent: True; cost of decomposition 81187664910401971714; M=36066853581120853920; log2/lam: M 3.248, decomposition 3.307, seed 3.383; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+    lam=24: 25 pieces independent: True; cost of decomposition 992080136542114830465901; M=405879308606191955046876; log2/lam: M 3.268, decomposition 3.321, seed 3.407; M <= cost <= U <= ((lam+2)/2)^2 M: True  [0s]
+4. Against the exact optima found by brute force (recheck_2026-11-28.py)
+    lam=2: M = 36 <= OPT = 49 <= ((lam+2)/2)^2 M = 144: True
+    lam=3: M = 243 <= OPT = 370 <= ((lam+2)/2)^2 M = 1518: True
+    lam=4: M = 2916 <= OPT = 4489 <= ((lam+2)/2)^2 M = 26244: True
+    lam=5: M = 21870 <= OPT = 31759 <= ((lam+2)/2)^2 M = 267907: True
+    lam=6: M = 291600 <= OPT = 481636 <= ((lam+2)/2)^2 M = 4665600: True
+    lam=7: M = 2066715 <= OPT = 3864508 <= ((lam+2)/2)^2 M = 41850978: True
+    lam=8: M = 32148900 <= OPT = 55636681 <= ((lam+2)/2)^2 M = 803722500: True
+    lam=9: M = 200884698 <= OPT = 416960434 <= ((lam+2)/2)^2 M = 6076762114: True
+    lam=10: M = 3486784401 <= OPT = 6357670225 <= ((lam+2)/2)^2 M = 125524238436: True
+5. The journal's table: log2/lam of the lower bound M and of the window decomposition's cost bound U
+    lam=16: lower bound 3.1817, window decomposition <= 3.2704 | journal: optimised 3.27, lower bound 3.182
+    lam=64: lower bound 3.3762, window decomposition <= 3.3979 | journal: optimised 3.398, lower bound 3.376
+    lam=128: lower bound 3.4205, window decomposition <= 3.4311 | journal: optimised 3.431, lower bound 3.421
+    lam=256: lower bound 3.4465, window decomposition <= 3.4514 | journal: optimised 3.451, lower bound 3.447
+    lam=1024: lower bound 3.4675, window decomposition <= 3.4689
+    lam=4096: lower bound 3.4746, window decomposition <= 3.4749
+6. Limit: max over omega of l(omega) + l(1 - omega), l = level whose superlevel set has width omega
+    max = 3.4774 at omega = 0.500; l concave on the grid: True; 2 l(1/2) = 3.4774
+ALL CHECKS PASSED
+
+real	3m11.137s
+user	3m9.788s
+sys	0m0.040s

@@ -1,0 +1,4 @@
+d=9 b=13 best loss 7.12e-05 (no zero found) 41s
+d=9 b=14 best loss 1.19e-24 (ZERO) 15s
+d=9 b=15 best loss 1.21e-23 (ZERO) 41s
+d=9 b=16 best loss 5.09e-08 (no zero found) 43s

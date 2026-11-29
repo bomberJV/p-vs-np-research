@@ -1,0 +1,4 @@
+lambda=2: exact in-algebra optimum = 49 ; seed = 49 ; ratio 1.0000 ; 4^lambda = 16
+lambda=3: exact in-algebra optimum = 370 ; seed = 370 ; ratio 1.0000 ; 4^lambda = 64
+lambda=4: exact in-algebra optimum = 4489 ; seed = 4489 ; ratio 1.0000 ; 4^lambda = 256
+lambda=5: exact in-algebra optimum = 31759 ; seed = 39856 ; ratio 0.7968 ; 4^lambda = 1024

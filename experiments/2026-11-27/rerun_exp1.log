@@ -1,0 +1,27 @@
+per-bit identity SWAP = I - 2*singlet: exact on all 16 entries
+lambda=1: sum_j (-2)^j O_j == SWAP^(x)lambda  (max err row 0.0e+00, col 0.0e+00)
+   j=0  rowrank 4 (formula 4)  colrank 1 (formula 1)  product 4  <= 12^lam=12 : True
+   j=1  rowrank 1 (formula 1)  colrank 4 (formula 4)  product 4  <= 12^lam=12 : True
+lambda=2: sum_j (-2)^j O_j == SWAP^(x)lambda  (max err row 0.0e+00, col 0.0e+00)
+   j=0  rowrank 16 (formula 16)  colrank 1 (formula 1)  product 16  <= 12^lam=144 : True
+   j=1  rowrank 7 (formula 7)  colrank 7 (formula 7)  product 49  <= 12^lam=144 : True
+   j=2  rowrank 1 (formula 1)  colrank 16 (formula 16)  product 16  <= 12^lam=144 : True
+lambda=3: sum_j (-2)^j O_j == SWAP^(x)lambda  (max err row 0.0e+00, col 0.0e+00)
+   j=0  rowrank 64 (formula 64)  colrank 1 (formula 1)  product 64  <= 12^lam=1728 : True
+   j=1  rowrank 37 (formula 37)  colrank 10 (formula 10)  product 370  <= 12^lam=1728 : True
+   j=2  rowrank 10 (formula 10)  colrank 37 (formula 37)  product 370  <= 12^lam=1728 : True
+   j=3  rowrank 1 (formula 1)  colrank 64 (formula 64)  product 64  <= 12^lam=1728 : True
+lambda=4: sum_j (-2)^j O_j == SWAP^(x)lambda  (max err row 0.0e+00, col 0.0e+00)
+   j=0  rowrank 256 (formula 256)  colrank 1 (formula 1)  product 256  <= 12^lam=20736 : True
+   j=1  rowrank 175 (formula 175)  colrank 13 (formula 13)  product 2275  <= 12^lam=20736 : True
+   j=2  rowrank 67 (formula 67)  colrank 67 (formula 67)  product 4489  <= 12^lam=20736 : True
+   j=3  rowrank 13 (formula 13)  colrank 175 (formula 175)  product 2275  <= 12^lam=20736 : True
+   j=4  rowrank 1 (formula 1)  colrank 256 (formula 256)  product 256  <= 12^lam=20736 : True
+lambda=5: sum_j (-2)^j O_j == SWAP^(x)lambda  (max err row 0.0e+00, col 0.0e+00)
+   j=0  rowrank 1024 (formula 1024)  colrank 1 (formula 1)  product 1024  <= 12^lam=248832 : True
+   j=1  rowrank 781 (formula 781)  colrank 16 (formula 16)  product 12496  <= 12^lam=248832 : True
+   j=2  rowrank 376 (formula 376)  colrank 106 (formula 106)  product 39856  <= 12^lam=248832 : True
+   j=3  rowrank 106 (formula 106)  colrank 376 (formula 376)  product 39856  <= 12^lam=248832 : True
+   j=4  rowrank 16 (formula 16)  colrank 781 (formula 781)  product 12496  <= 12^lam=248832 : True
+   j=5  rowrank 1 (formula 1)  colrank 1024 (formula 1024)  product 1024  <= 12^lam=248832 : True
+ALL CHECKS PASS

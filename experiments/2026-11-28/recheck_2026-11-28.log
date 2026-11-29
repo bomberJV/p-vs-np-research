@@ -1,0 +1,41 @@
+1. Seed costs from Lemma A's rank formulas
+   lam = 2..5: [49, 370, 4489, 39856] | journal: [49, 370, 4489, 39856]
+   rowrank * colrank <= 12^lam for every j, lam <= 300: True
+   log2(seed)/lam at 16, 64, 128, 256: [3.35, 3.498, 3.534, 3.556] | journal: [3.35, 3.498, 3.534, 3.556]
+2. Dense check of the per-bit identity and of Lemma A's rank formulas, lam = 1..5
+   lam=1: ranks of every O_j match the formulas: True; sum (-2)^j O_j = swap: True
+   lam=2: ranks of every O_j match the formulas: True; sum (-2)^j O_j = swap: True
+   lam=3: ranks of every O_j match the formulas: True; sum (-2)^j O_j = swap: True
+   lam=4: ranks of every O_j match the formulas: True; sum (-2)^j O_j = swap: True
+   lam=5: ranks of every O_j match the formulas: True; sum (-2)^j O_j = swap: True
+3. Exact optimum inside the algebra (brute force over supports, rational arithmetic)
+   lam=2: optimum 49, without rank coincidences 49, seed 49 | journal: 49
+           top piece(s): f(1, 2) h(1, 2) coincidence=0   [0s]
+   lam=3: optimum 370, without rank coincidences 370, seed 370 | journal: 370
+           top piece(s): f(0, 2, 3) h(2, 3) coincidence=0; f(2, 3) h(0, 2, 3) coincidence=0   [0s]
+   lam=4: optimum 4489, without rank coincidences 4489, seed 4489 | journal: 4489
+           top piece(s): f(2, 3, 4) h(2, 3, 4) coincidence=0   [0s]
+   lam=5: optimum 31759, without rank coincidences 36994, seed 39856 | journal: 31759
+           top piece(s): f(0, 3, 4, 5) h(3, 5) coincidence=1; f(3, 5) h(0, 3, 4, 5) coincidence=1   [0s]
+   lam=6: optimum 481636, without rank coincidences 481636, seed 481636
+           top piece(s): f(3, 4, 5, 6) h(3, 4, 5, 6) coincidence=0   [1s]
+   lam=7: optimum 3864508, without rank coincidences 3864508, seed 4613596
+           top piece(s): f(0, 4, 5, 6, 7) h(4, 5, 6, 7) coincidence=0; f(4, 5, 6, 7) h(0, 4, 5, 6, 7) coincidence=0   [2s]
+   lam=8: optimum 55636681, without rank coincidences 55636681, seed 55636681
+           top piece(s): f(4, 5, 6, 7, 8) h(4, 5, 6, 7, 8) coincidence=0   [7s]
+   lam=9: optimum 416960434, without rank coincidences 416960434, seed 557212744
+           top piece(s): f(0, 5, 6, 7, 8, 9) h(5, 6, 7, 8, 9) coincidence=0; f(5, 6, 7, 8, 9) h(0, 5, 6, 7, 8, 9) coincidence=0   [23s]
+   lam=10: optimum 6357670225, without rank coincidences 6357670225, seed 6711214084
+           top piece(s): f(0, 6, 7, 8, 9, 10) h(0, 6, 7, 8, 9, 10) coincidence=0   [84s]
+4. Dense 1024 x 1024 check of a lam = 5 decomposition built from the optimum's pieces
+   pieces: 6 | exact sum equals the swap vector: True
+   f-support (0, 1, 2, 3, 4, 5), h-support (5,): dense ranks 1024 x 1 = 1024, predicted 1024 x 1
+   f-support (5,), h-support (0, 1, 2, 3, 4, 5): dense ranks 1 x 1024 = 1024, predicted 1 x 1024
+   f-support (0, 2, 3, 4, 5), h-support (4, 5): dense ranks 619 x 16 = 9904, predicted 619 x 16
+   f-support (4, 5), h-support (0, 2, 3, 4, 5): dense ranks 16 x 619 = 9904, predicted 16 x 619
+   f-support (0, 3, 4, 5), h-support (3, 5): dense ranks 349 x 91 = 31759, predicted 349 x 91
+   f-support (3, 5), h-support (0, 3, 4, 5): dense ranks 91 x 349 = 31759, predicted 91 x 349
+   largest product 31759 | max abs error of the dense sum against the swap: 0.0
+5. Constant in conjecture C1
+   2L = 3.4774, rho = 0.8694 | journal: 3.4774, 0.8694
+ALL JOURNAL FIGURES REPRODUCED

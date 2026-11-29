@@ -1,0 +1,7 @@
+lam | seed max R_jC_j (log2/lam) | optimised decomposition, upper bound (log2/lam) | in-algebra lower bound (log2/lam) | upper/seed
+ 48 | 3.4770 | 3.3795 | 3.3495 | ratio 0.03901   IMPROVES
+ 64 | 3.4979 | 3.3979 | 3.3762 | ratio 0.01185   IMPROVES
+ 96 | 3.5211 | 3.4193 | 3.4049 | ratio 0.001138   IMPROVES
+128 | 3.5340 | 3.4311 | 3.4205 | ratio 0.0001092   IMPROVES
+192 | 3.5480 | 3.4442 | 3.4374 | ratio 1.007e-06   IMPROVES
+256 | 3.5556 | 3.4514 | 3.4465 | ratio 9.337e-09   IMPROVES

@@ -1,0 +1,45 @@
+calibration profile (16,1),(7,7),(1,16): best loss 5.362e-25 -> FOUND
+calibration (two-term-like, feasible: I + (SWAP-I)): best loss 9.923e-27
+41 profiles with every term's rank product <= 48 (up to row/column duality)
+  [(3, 16), (3, 16), (12, 4)]  best loss 4.276e-07 
+  [(3, 16), (3, 16), (16, 3)]  best loss 1.769e-23 ZERO FOUND
+  [(3, 16), (4, 12), (9, 5)]  best loss 4.407e-05 
+  [(3, 16), (4, 12), (12, 4)]  best loss 7.463e-07 
+  [(3, 16), (4, 12), (16, 3)]  best loss 1.269e-23 ZERO FOUND
+  [(3, 16), (5, 9), (8, 6)]  best loss 1.692e-05 
+  [(3, 16), (5, 9), (9, 5)]  best loss 5.414e-07 
+  [(3, 16), (5, 9), (12, 4)]  best loss 1.032e-08 
+  [(3, 16), (5, 9), (16, 3)]  best loss 2.231e-12 
+  [(3, 16), (6, 8), (8, 6)]  best loss 1.221e-12 
+  [(3, 16), (6, 8), (9, 5)]  best loss 6.607e-09 
+  [(3, 16), (6, 8), (12, 4)]  best loss 4.004e-10 
+  [(3, 16), (6, 8), (16, 3)]  best loss 9.336e-15 
+  [(3, 16), (8, 6), (8, 6)]  best loss 3.148e-07 
+  [(3, 16), (8, 6), (9, 5)]  best loss 1.819e-13 
+  [(3, 16), (8, 6), (12, 4)]  best loss 5.232e-09 
+  [(3, 16), (9, 5), (9, 5)]  best loss 2.854e-09 
+  [(3, 16), (9, 5), (12, 4)]  best loss 3.047e-12 
+  [(3, 16), (12, 4), (12, 4)]  best loss 1.591e-11 
+  [(4, 12), (4, 12), (8, 6)]  best loss 1.207e-05 
+  [(4, 12), (4, 12), (9, 5)]  best loss 8.779e-06 
+  [(4, 12), (4, 12), (12, 4)]  best loss 9.753e-08 
+  [(4, 12), (5, 9), (8, 6)]  best loss 4.219e-06 
+  [(4, 12), (5, 9), (9, 5)]  best loss 2.018e-07 
+  [(4, 12), (5, 9), (12, 4)]  best loss 5.757e-09 
+  [(4, 12), (6, 8), (6, 8)]  best loss 5.227e-11 
+  [(4, 12), (6, 8), (8, 6)]  best loss 9.510e-10 
+  [(4, 12), (6, 8), (9, 5)]  best loss 1.084e-11 
+  [(4, 12), (6, 8), (12, 4)]  best loss 3.283e-18 
+  [(4, 12), (8, 6), (8, 6)]  best loss 9.551e-09 
+  [(4, 12), (8, 6), (9, 5)]  best loss 2.269e-09 
+  [(4, 12), (9, 5), (9, 5)]  best loss 4.472e-14 
+  [(5, 9), (5, 9), (6, 8)]  best loss 2.206e-17 
+  [(5, 9), (5, 9), (8, 6)]  best loss 1.509e-07 
+  [(5, 9), (5, 9), (9, 5)]  best loss 1.056e-09 
+  [(5, 9), (6, 8), (6, 8)]  best loss 3.540e-23 ZERO FOUND
+  [(5, 9), (6, 8), (8, 6)]  best loss 4.449e-09 
+  [(5, 9), (6, 8), (9, 5)]  best loss 1.183e-08 
+  [(5, 9), (8, 6), (8, 6)]  best loss 1.186e-11 
+  [(6, 8), (6, 8), (6, 8)]  best loss 3.310e-10 
+  [(6, 8), (6, 8), (8, 6)]  best loss 5.585e-09 
+profiles tried: 41 of 41 ; zeros found: 3 ; elapsed 326s

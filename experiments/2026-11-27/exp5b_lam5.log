@@ -1,0 +1,17 @@
+lambda=5  seed max cost=39856  optimised budget B=36994  ratio=0.9282
+exact check: 6 terms sum to SWAP^(x)5 coefficient vector ((-2)^j)_j
+  term: supp f=[5] supp h=[0, 1, 2, 3, 4, 5]  rowrank=1 colrank=1024  cost=1024
+  term: supp f=[4, 5] supp h=[1, 2, 3, 4, 5]  rowrank=16 colrank=781  cost=12496
+  term: supp f=[3, 5] supp h=[0, 3, 4, 5]  rowrank=91 colrank=349  cost=31759
+  term: supp f=[0, 3, 4, 5] supp h=[3, 5]  rowrank=349 colrank=91  cost=31759
+  term: supp f=[0, 2, 3, 4, 5] supp h=[4, 5]  rowrank=619 colrank=16  cost=9904
+  term: supp f=[0, 1, 2, 3, 4, 5] supp h=[5]  rowrank=1024 colrank=1  cost=1024
+max term cost = 31759  (seed 39856)  -> IMPROVES ; log2/lambda 2.9910 vs seed 3.0565
+  dense check: numerical rowrank 1 (model 1), colrank 1024 (model 1024) ok
+  dense check: numerical rowrank 16 (model 16), colrank 781 (model 781) ok
+  dense check: numerical rowrank 91 (model 91), colrank 349 (model 349) ok
+  dense check: numerical rowrank 349 (model 349), colrank 91 (model 91) ok
+  dense check: numerical rowrank 619 (model 619), colrank 16 (model 16) ok
+  dense check: numerical rowrank 1024 (model 1024), colrank 1 (model 1) ok
+  dense check: sum of terms equals SWAP^(x)5, max entry error 0.00e+00
+DENSE CHECKS PASS

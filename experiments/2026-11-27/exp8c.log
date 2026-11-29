@@ -1,0 +1,16 @@
+d=8 b=5 best loss 3.40e+01 (no zero found) 35s
+d=8 b=6 best loss 2.40e+01 (no zero found) 37s
+d=8 b=7 best loss 1.80e+01 (no zero found) 51s
+d=7 b=7 best loss 6.02e+00 (no zero found) 35s
+d=7 b=8 best loss 6.64e-26 (ZERO) 7s
+d=7 b=9 best loss 5.03e-25 (ZERO) 4s
+d=9 b=8 best loss 1.70e+01 (no zero found) 14s
+d=9 b=9 best loss 1.30e+01 (no zero found) 37s
+d=9 b=10 best loss 9.03e+00 (no zero found) 38s
+d=9 b=11 best loss 5.01e+00 (no zero found) 41s
+d=9 b=12 best loss 1.68e-02 (no zero found) 40s
+d=10 b=9 best loss 3.20e+01 (no zero found) 15s
+d=10 b=10 best loss 2.01e+01 (no zero found) 92s
+d=10 b=11 best loss 1.46e+01 (no zero found) 82s
+d=10 b=12 best loss 6.69e-02 (no zero found) 53s
+d=10 b=13 best loss 1.12e-03 (no zero found) 55s

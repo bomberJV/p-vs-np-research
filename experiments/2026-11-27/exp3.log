@@ -1,0 +1,8 @@
+grid 2x2, lambda=2: 1 rectangles, 3 expansion terms
+Z_full   = 158.000000
+Z_expand = 158.000000
+relative difference = 0.00e+00
+grid 2x3, lambda=2: 3 rectangles, 27 expansion terms
+Z_full   = 54950.000000
+Z_expand = 54950.000000
+relative difference = 0.00e+00

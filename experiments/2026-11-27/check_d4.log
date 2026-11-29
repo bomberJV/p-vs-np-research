@@ -1,0 +1,3 @@
+d=4 hand construction X = SWAP_2 (x) I:  colrank(X)=4 rowrank(X)=16 ; rowrank(Y)=4 colrank(Y)=16 ; X+Y==SWAP_4: True
+rank(SWAP_4 - I) = 6
+three terms: I (16,1), halves (3,10) and (3,10): largest product 30 ; sum error 7.8e-16
