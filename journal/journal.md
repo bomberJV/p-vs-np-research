@@ -1,6 +1,6 @@
 # P vs NP research journal
 
-> **Snapshot.** Exported on 29 November 2026 from the live research journal at revision 72. Only two things were changed for GitHub: display formulas use `math` blocks, and the interactive dependency graph is replaced by a note. The journal was written by Claude for Brandon, so "your PC" means Brandon's and "I" means Claude. Later work is not reflected here.
+> **Snapshot.** Exported on 29 November 2026 from the live research journal at revision 72. Only two things were changed for GitHub: display formulas are written for GitHub's math renderer, and the interactive dependency graph is replaced by a note. The journal was written by Claude for Brandon, so "your PC" means Brandon's and "I" means Claude. Later work is not reflected here.
 
 Nov 27, 2026 · @Brandon
 
@@ -160,9 +160,9 @@ Here I is two vertical wires (rank 4 between the rows, rank 1 between the column
 5. Lemma A (proved here).
 
 ```math
-\operatorname{rowrank}(O_j)=\sum_{s\le \lambda-j}\binom{\lambda}{s}3^{s},\qquad
-\operatorname{colrank}(O_j)=\sum_{t\le j}\binom{\lambda}{t}3^{t},\qquad
-\operatorname{rowrank}(O_j)\cdot\operatorname{colrank}(O_j)\le 12^{\lambda}.
+\mathrm{rowrank}(O_j)=\sum_{s\le \lambda-j}\binom{\lambda}{s}3^{s},\qquad
+\mathrm{colrank}(O_j)=\sum_{t\le j}\binom{\lambda}{t}3^{t},\qquad
+\mathrm{rowrank}(O_j)\cdot\mathrm{colrank}(O_j)\le 12^{\lambda}.
 ```
 
 Proof of Lemma A. Row side: per bit, I = P + Q with Q the rank-3 triplet projector, and P, Q are orthogonal projectors. On the subspace with t singlet bits, of dimension C(λ,t)·3^(λ−t), O\_j acts as the scalar C(t,j), which is nonzero exactly when t ≥ j. Column side: after regrouping legs, I becomes twice a rank-1 projector onto a vector Φ, and P becomes half an involution that fixes Φ; these commute, and O\_j is nonzero exactly on basis vectors with at most j bits off Φ. The bound: for α = j/λ between 1/4 and 3/4 a Chernoff estimate gives the product at most (3·4^H(α))^λ ≤ 12^λ; outside that range one factor is at most 4^λ and the other at most 2.31^λ.
