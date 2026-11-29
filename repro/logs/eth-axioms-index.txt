@@ -1,0 +1,599 @@
+'PaperIndex.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheoremInNamesInOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheoremOverNarrowImports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.polynomialIsBelowTheBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.forAllPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.variablesAreFew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.codeIsShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.polynomialIsBelowTheBoundInM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.polynomialIsBelowTheBoundInN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.mainTheorem.NamesInOrder.builtIsAssembledDirectly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.mainTheorem.CountedRoute.onEveryMachineWithQueryAccess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.mainTheorem.CountedRoute.closedStatementsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.mainTheorem.CountedRoute.onEveryMachineWithQueryAccessFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.threeSat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSatByAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSatInPrinted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSatInPrintedByAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSatInExits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSatInExitsByAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stFoldUntil' depends on axioms: [propext, Quot.sound]
+'PaperIndex.threeSat.Exits.stFirstUntil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stWalkUntil' depends on axioms: [propext, Quot.sound]
+'PaperIndex.threeSat.Exits.stFoldUntilPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stFirstUntilOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stWalkUntilOf' depends on axioms: [propext, Quot.sound]
+'PaperIndex.threeSat.Suffices.stPrintedGivesSparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Suffices.stLoopRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Suffices.stTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Suffices.stSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Suffices.stLoopRunsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Suffices.stSufficesOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stCliqueOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stCountNil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stCountCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stCountCostOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stAlgorithmOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stDecides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stDecidesOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stProofNamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stProofNamedOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stThroughEStarOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Exits.stByAlgorithmOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.stProofNamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.stClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.stAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.stDecides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.endStatements_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.endStatements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Given.stClique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Given.stProofNamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Given.stAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Given.stDecides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Given.endStatements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stSetFormOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stSetForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Printed.stCountCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Given.stCountCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stPaddingValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stOccNet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stOccNetSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stOccNetCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stOccNetCountsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stRowSumReached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stWrites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.threeSat.Coding.stCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.factorsThrough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.network.Given.stFormulaGiven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.network.Coding.stOccNetIs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.tableQueries' does not depend on any axioms
+'PaperIndex.clique.Value.stSumOverSettings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Value.stCopiesMustAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Value.stOneStringPerEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Value.stCliqueValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Value.stCliqueValueOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Printed.stToLists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Printed.stCliqueValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.Printed.stAskServes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.clique.QueryMachines.Bridge.tablesValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stMono' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stWithinRules' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stUnique' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.stClose' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stQueriesLe' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stSlowDown' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stSubst' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stPlug' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stSubstWithin' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stCloseSubst' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stPolyPlug' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stPolySubst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stPolyClose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stLiftRuns' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.stQueryRuns' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stMapAskRuns' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.stMapInRuns' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.stMapOutRuns' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.stBindRuns' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stBothRuns' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stBranchRuns' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.stFoldWhileRuns' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.stFoldRangeRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.Groundwork.Stepped.ofOption_runs' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_lift' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_query' depends on axioms: [Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_mapAsk' depends on axioms: [Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_mapIn' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_mapOut' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_bind' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_foldWhile' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_branch' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_both' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_ite' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_const' does not depend on any axioms
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_optBind' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_foldRange' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_sumRange' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_prodRange' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.QueryMachines.QueryMachine.close_gated' depends on axioms: [propext, Quot.sound]
+'PaperIndex.achievable.Printed.stMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.Printed.stBrute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.achievable.Printed.stHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingForTheAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stYIsSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stPairProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stVarIsSumOfCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stCovDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stCovLeOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stMeeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stHence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stVarOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stSoMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stTotalLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stChebOfVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stSomePairOfCheb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stGroupingOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.groupingFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stSearchOfGrouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Variance.stSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stLayout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stSameBlock' depends on axioms: [propext, Quot.sound]
+'PaperIndex.grouping.Value.stAppendedZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stSumsInside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stJointSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stSumOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stValueEqualsZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stJointSumOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stValueEqualsZOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stValueOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Value.stValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Exits.stSearchStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Exits.stSearchStopsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Exits.stGroupingLemmaOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Exits.stKeeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Exits.stKeepsOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Printed.stAnswerEachQuery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Printed.stEntryCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Printed.stGroupingTiedOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Printed.stGroupingPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Printed.stOnProcedures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Given.stOnGiven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.grouping.Exits.stGroupingLemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.eightSquareIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.piecesLemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.levelHence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Exits.stLevelUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Exits.stLevelUpOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Exits.stLevelAchievableOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Exits.stEStarOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Exits.eStar_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.grid_isNetwork_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.stBothNetworks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.stLevelTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.stLevelPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.levelProposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.eStarZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Printed.stEveryEta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Given.stGridGiven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Given.stLevelTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Given.stLevelPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Given.stEveryEta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Coding.stGridLength' depends on axioms: [propext]
+'PaperIndex.level.Coding.stGridPadding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.level.Exits.stLevelAchievable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsificationAsEnumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsificationWithItsList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsification.Enumerate.stProducedIsList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsification.Enumerate.stSameTree' depends on axioms: [propext, Quot.sound]
+'PaperIndex.sparsification.Enumerate.stEnumeratesTau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsification.Enumerate.stNamedOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sparsification.Enumerate.stNamedGives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSatForACodeWithoutSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentsIncrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.limitAndEth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.sInfinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.eth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.seth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.FreeCode.stBrute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.bruteForce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.atMostOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.allZeroRandomized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.sameMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.henceForEverySequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.deterministicIsRandomized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.randomnessHelps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.sInfty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.ETH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.SETH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.exponentOfKSat.SatFree.codeReadable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethIsFalse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFailForACodeWithoutSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFailForRandomizedAlgorithms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.nsethFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFailInThePrintedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SatFree.supOneGivesPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SatFree.sethGivesSomeK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SplitSat.stReduceCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SplitSat.stLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SplitSat.stSparsifyK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SplitSat.stImplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SplitSat.stReduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.SplitSat.stReduceCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FreeCode.stReader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FreeCode.stLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FreeCode.stBehindReader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stCore3Eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stCore3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stSATsplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stTiedTM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.SplitSat.stTiedThreeTM' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.SplitSat.endFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.FreeCode.stTiedThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.FreeCode.stTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.FreeCode.allZeroFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.Consequences.stVerifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.Consequences.stSmallWidths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.ethAndSethFail.FromPrinted.Consequences.nsethFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.ethAndSethFail.PrintedOrder.stThreeSatFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.PrintedOrder.stHosted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.ethAndSethFail.PrintedOrder.endThroughImplication' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.ethAndSethFail.PrintedOrder.hostedFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.circuits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.circuits.FromPrinted.Consequences.stAlgoRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.circuits.FromPrinted.Consequences.circuitsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.countingInThePrintedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stNumOccLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stSameAsFin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stCountOcc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stCountNil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stCountAllOccur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stNumOccCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.Occ.stTimesFreeCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.SplitCount.stCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.SplitCount.stDisjoint' depends on axioms: [propext, Quot.sound]
+'PaperIndex.counting.SplitCount.stDisjointLeaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.SplitCount.stStepOneFor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.SplitCount.stSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.SplitCount.stStepTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.SplitCount.stStepThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stComputesZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stCountIsNetworkMachine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stStepOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stCountsAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stCountsWithAnyCliqueAlgorithm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stEngineCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stCOUNTsplitCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stTiedTM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.endFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stAddUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stepTwoFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.tiedFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.FromPrinted.SplitCount.stFirstLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stCovered' depends on axioms: [propext, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stRootSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stTreeAddsUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stStepAdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.treeAddsUpFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.stepAddsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.counting.PrintedOrder.boundsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphsFromThreeSatAlone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stGammaCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stForces' depends on axioms: [propext, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stUniqueExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stSizeGates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stCircuitExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stSizedFromEngine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stSizedFromEngines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stSizedViaGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stSizedBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.SizeCircuit.stSizedCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stFromGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stOnTuringMachines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stIndepAlone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stComplCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stReadersCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stReaders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stFromSized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stFromGamma_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stCliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Complement.stComplMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stAskSized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stCert_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stColoring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stDominating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.Sat3Graph.stSets_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.FromPrinted.Consequences.stSetsCounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.FromPrinted.Consequences.stColoringsCounted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.graphs.FromPrinted.Consequences.stDominatingCounted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.graphs.FromPrinted.Consequences.graphsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.FromPrinted.Sat3Graph.stWithThreeSatMachine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.graphs.FromPrinted.Sat3Graph.stTiedTM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.graphs.FromPrinted.Sat3Graph.endFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.generalPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.generalPieces.PiecesCounted.toPure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.generalPieces.PiecesCounted.growWithTheParameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.generalPieces.PiecesCounted.mayAssume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.generalPieces.PiecesCounted.eightSquarePieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.generalPieces.PiecesCounted.oracleFromAlgorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.generalPieces.PiecesCounted.fromPadded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.entryPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.entrySameRuns' depends on axioms: [propext, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.labelLengthIsL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.searchFinds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.searchCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.groupingWithCallFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.groupingWithCall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.groupingExplicitFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.groupingPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.groupingExplicit.ExplicitCost.entryCostExplicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.runningTimesFromPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.cliquesOfAllLevelsInCountedOperations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.bitsOfTablesFacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.needSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.CliqueLevels.solvesOfSolvesInFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.selfCallPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.towerPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.selfCallRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.towerRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.costShape' does not depend on any axioms
+'PaperIndex.rate.QueryMachines.Bridge.everyWordIsCompared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.runForIsRight' depends on axioms: [propext, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.runForPolyFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.runForPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.needIsSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.solverOfMachinePolyFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.solverOfMachinePoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Bridge.solverOfMachineLevelsFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.costSlowDown' depends on axioms: [propext, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.Toy.toyPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.Toy.toyMeets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.QueryMachines.Tower.Toy.toyRuns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.boundInTheNumberOfClauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.expHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.someVariableOccurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.allOccurOfUnary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.countsFromPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.countsUnaryFromPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.boundInClausesIsHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.boundInClausesFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.ClausesOccur.boundInClauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.preparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.topOccurOfTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.countsFromPiecesTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.boundInClausesTied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.untie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.everyWrapperCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.OccurM.everyWrapperCountsUnary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.CliqueLevels.solvesGrowsWithTheConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidth.provisoHolds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidth.countsFromPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.chainOfInequalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.rateOfThePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.conditionsHoldEventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.readAsThree' does not depend on any axioms
+'PaperIndex.rate.FixedWidthSteps.smallCasesAreWithinTheBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.hypothesisHoldsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.everyChoiceCountsFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.sentenceFromTheSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.hypothesisHolds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.FixedWidthSteps.everyChoiceCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.NamesInOrder.boundInMWithoutThePolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.NamesInOrder.onEverySolver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.rate.NamesInOrder.boundInMHolds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.halfPieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.halfPiecesNamed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.halfPieces.PiecesCounted.halfPiecesFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.operators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stFrontEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stPadKeepsCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stInputLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stLastStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stFromVariablesB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stCanBeWrappedAndEveryWrapperCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.count.ThmCount.stRemarkTime_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stRates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stMEps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stMEpsClauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.count.ThmCount.stRemarkTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.QueryMachines.Bridge.pickOfFacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevelsForEveryMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.thmVariablesAWithNumberBetween' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.walkTreeIsSparsify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.outputsAreFew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.outputsAreWithinTheSetting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.ownDeltaIsBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.occBoundIsThePrinted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.boundsGrowWithDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.oneOutputCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.walkCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.exponentIsWithinTheBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.planFailsOnlyAboveN' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.cutOffIsIdle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.widthOnTheCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.countIsRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.RecursionToBound.countIsPolynomialTime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.QueryMachines.Bridge.cutNumberFacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.QueryMachines.Bridge.precisionCarriesOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.QueryMachines.Bridge.solverOfMachineLevels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.CliqueLevels.levelsAreComputed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.inParticular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.solverFromMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.partAFromThePaddingString' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.partAForEveryMachineFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.partAFromEveryMachine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.partAForEveryMachine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLogFromLevels.ThmVariables.boundAtANumberBetween' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLogFromPartA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.theRecursionMeetsTheHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.theRecursionHasLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.thePairsSatisfyTheHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.thetaOfThePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.mainRegimeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.widthOr3Stmt' depends on axioms: [propext, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.theBoundIncreasesWithTheWidth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLog.PairsToBound.frontEndAndTestExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.everyExhaustiveMachineTriesAll' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLog.PairsToBound.exhaustiveMachineExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.clauseCountPowStmt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.fallBackIsWithinTheBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.PairsToBound.everyChoiceMeetsThmVariablesB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLog.PairsToBound.thmVariablesAImpliesThmVariablesB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.oneLog.CountedRoute.onTheCountedRecursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.oneLog.CountedRoute.onTheCountedRecursionFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBoundsFromTheTwoTheorems' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBoundsIsTheMainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.propositionsUnfold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.boundInMSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.renamedCodeIsTheCodeOfARenaming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.renamingFrontEndExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.bothComputeTheSameNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.renamedCodeIsPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.overheadGoesIntoC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.everyAlternationMeetsMinBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.everyAlternationDecidesWithinMinBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.decidingFromTheTwoTheorems' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.MinOfBounds.theTwoTheoremsImplyMinBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.NamesInOrder.alternationCostGoesIntoC' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.NamesInOrder.everyDirectAlternationMeetsTheBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.minOfBounds.NamesInOrder.corMinHolds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.NamesInOrder.generalFormFollows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.minOfBounds.NamesInOrder.generalFormFollowsAsPropositions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperIndex.cutOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperIndex.familyOfChecks' depends on axioms: [propext, Classical.choice, Quot.sound]

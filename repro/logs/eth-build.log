@@ -1,0 +1,1576 @@
+﻿=== RUN 2026-11-28T16:42:33.7692387-05:00 commit db8472ee0fe3ebea21765160a6e3a04f5eaba4c5
+=== START cache-get 2026-11-28T16:42:33.8347014-05:00
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision '0df444a360eaa60ab8c11dca51a86af692955474'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+Γ£ö [1/5] Built Cache.Cli (979ms)
+Γ£ö [2/5] Built Cache.Lean (1.0s)
+Γ£ö [6/26] Built Cache.Cli:c.o (229ms)
+Γ£ö [7/26] Built Cache.Lean:c.o (232ms)
+Γ£ö [8/26] Built Cache.Infra (1.1s)
+Γ£ö [9/26] Built Cache.Infra:c.o (172ms)
+Γ£ö [10/26] Built Batteries.Tactic.OpenPrivate (1.7s)
+Γ£ö [11/26] Built Batteries.Tactic.OpenPrivate:c.o (2.0s)
+Γ£ö [12/26] Built Cache.IO (2.1s)
+Γ£ö [13/26] Built Cache.IO:c.o (1.7s)
+Γ£ö [14/26] Built Cache.Hashing (1.8s)
+Γ£ö [15/26] Built Cache.Hashing:c.o (2.4s)
+Γ£ö [16/26] Built Cache.Requests (2.4s)
+Γ£ö [17/26] Built Cache.Marker (1.6s)
+Γ£ö [18/26] Built Cache.Requests:c.o (1.7s)
+Γ£ö [19/26] Built Cache.Marker:c.o (1.6s)
+Γ£ö [20/26] Built Cache.Query (1.7s)
+Γ£ö [21/26] Built Cache.Warning (1.7s)
+Γ£ö [22/26] Built Cache.Query:c.o (1.7s)
+Γ£ö [23/26] Built Cache.Main (1.0s)
+Γ£ö [24/26] Built Cache.Warning:c.o (1.9s)
+Γ£ö [25/26] Built Cache.Main:c.o (606ms)
+Γ£ö [26/26] Built cache:exe (2.0s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 8690 file(s) from leanprover-community/mathlib4 cache at https://lakecache.blob.core.windows.net/mathlib4-master
+System.Management.Automation.RemoteException
+Downloaded: 1 file(s) [attempted 1/8690 = 0%, 84 KB/s], Decompressed: 0[K
+Downloaded: 46 file(s) [attempted 46/8690 = 0%, 328 KB/s], Decompressed: 0[K
+Downloaded: 113 file(s) [attempted 113/8690 = 1%, 765 KB/s], Decompressed: 0[K
+Downloaded: 183 file(s) [attempted 183/8690 = 2%, 706 KB/s], Decompressed: 1[K
+Downloaded: 198 file(s) [attempted 198/8690 = 2%, 341 KB/s], Decompressed: 1[K
+Downloaded: 219 file(s) [attempted 219/8690 = 2%, 179 KB/s], Decompressed: 1[K
+Downloaded: 244 file(s) [attempted 244/8690 = 2%, 1181 KB/s], Decompressed: 1[K
+Downloaded: 257 file(s) [attempted 257/8690 = 2%, 370 KB/s], Decompressed: 1[K
+Downloaded: 282 file(s) [attempted 282/8690 = 3%, 846 KB/s], Decompressed: 1[K
+Downloaded: 327 file(s) [attempted 327/8690 = 3%, 1358 KB/s], Decompressed: 1[K
+Downloaded: 336 file(s) [attempted 336/8690 = 3%, 281 KB/s], Decompressed: 1[K
+Downloaded: 353 file(s) [attempted 353/8690 = 4%, 369 KB/s], Decompressed: 1[K
+Downloaded: 362 file(s) [attempted 362/8690 = 4%, 465 KB/s], Decompressed: 1[K
+Downloaded: 391 file(s) [attempted 391/8690 = 4%, 165 KB/s], Decompressed: 1[K
+Downloaded: 415 file(s) [attempted 415/8690 = 4%, 270 KB/s], Decompressed: 1[K
+Downloaded: 466 file(s) [attempted 466/8690 = 5%, 189 KB/s], Decompressed: 1[K
+Downloaded: 480 file(s) [attempted 480/8690 = 5%, 101 KB/s], Decompressed: 1[K
+Downloaded: 528 file(s) [attempted 528/8690 = 6%, 1004 KB/s], Decompressed: 175[K
+Downloaded: 543 file(s) [attempted 543/8690 = 6%, 302 KB/s], Decompressed: 175[K
+Downloaded: 585 file(s) [attempted 585/8690 = 6%, 847 KB/s], Decompressed: 175[K
+Downloaded: 634 file(s) [attempted 634/8690 = 7%, 143 KB/s], Decompressed: 175[K
+Downloaded: 699 file(s) [attempted 699/8690 = 8%, 548 KB/s], Decompressed: 175[K
+Downloaded: 746 file(s) [attempted 746/8690 = 8%, 1415 KB/s], Decompressed: 175[K
+Downloaded: 771 file(s) [attempted 771/8690 = 8%, 584 KB/s], Decompressed: 175[K
+Downloaded: 788 file(s) [attempted 788/8690 = 9%, 314 KB/s], Decompressed: 175[K
+Downloaded: 799 file(s) [attempted 799/8690 = 9%, 790 KB/s], Decompressed: 175[K
+Downloaded: 825 file(s) [attempted 825/8690 = 9%, 141 KB/s], Decompressed: 175[K
+Downloaded: 850 file(s) [attempted 850/8690 = 9%, 258 KB/s], Decompressed: 175[K
+Downloaded: 877 file(s) [attempted 877/8690 = 10%, 186 KB/s], Decompressed: 175[K
+Downloaded: 894 file(s) [attempted 894/8690 = 10%, 374 KB/s], Decompressed: 175[K
+Downloaded: 920 file(s) [attempted 920/8690 = 10%, 1445 KB/s], Decompressed: 175[K
+Downloaded: 930 file(s) [attempted 930/8690 = 10%, 765 KB/s], Decompressed: 175[K
+Downloaded: 953 file(s) [attempted 953/8690 = 10%, 525 KB/s], Decompressed: 175[K
+Downloaded: 969 file(s) [attempted 969/8690 = 11%, 112 KB/s], Decompressed: 493[K
+Downloaded: 1037 file(s) [attempted 1037/8690 = 11%, 681 KB/s], Decompressed: 493[K
+Downloaded: 1060 file(s) [attempted 1060/8690 = 12%, 174 KB/s], Decompressed: 493[K
+Downloaded: 1069 file(s) [attempted 1069/8690 = 12%, 153 KB/s], Decompressed: 493[K
+Downloaded: 1071 file(s) [attempted 1071/8690 = 12%, 34 KB/s], Decompressed: 493[K
+Downloaded: 1109 file(s) [attempted 1109/8690 = 12%, 75 KB/s], Decompressed: 493[K
+Downloaded: 1161 file(s) [attempted 1161/8690 = 13%, 854 KB/s], Decompressed: 493[K
+Downloaded: 1179 file(s) [attempted 1179/8690 = 13%, 474 KB/s], Decompressed: 493[K
+Downloaded: 1188 file(s) [attempted 1188/8690 = 13%, 383 KB/s], Decompressed: 493[K
+Downloaded: 1211 file(s) [attempted 1211/8690 = 13%, 20 KB/s], Decompressed: 493[K
+Downloaded: 1239 file(s) [attempted 1239/8690 = 14%, 121 KB/s], Decompressed: 493[K
+Downloaded: 1260 file(s) [attempted 1260/8690 = 14%, 275 KB/s], Decompressed: 493[K
+Downloaded: 1278 file(s) [attempted 1278/8690 = 14%, 253 KB/s], Decompressed: 493[K
+Downloaded: 1297 file(s) [attempted 1297/8690 = 14%, 198 KB/s], Decompressed: 493[K
+Downloaded: 1321 file(s) [attempted 1321/8690 = 15%, 319 KB/s], Decompressed: 493[K
+Downloaded: 1340 file(s) [attempted 1340/8690 = 15%, 200 KB/s], Decompressed: 493[K
+Downloaded: 1411 file(s) [attempted 1411/8690 = 16%, 624 KB/s], Decompressed: 493[K
+Downloaded: 1423 file(s) [attempted 1423/8690 = 16%, 251 KB/s], Decompressed: 493[K
+Downloaded: 1466 file(s) [attempted 1466/8690 = 16%, 305 KB/s], Decompressed: 493[K
+Downloaded: 1497 file(s) [attempted 1497/8690 = 17%, 381 KB/s], Decompressed: 493[K
+Downloaded: 1504 file(s) [attempted 1504/8690 = 17%, 272 KB/s], Decompressed: 493[K
+Downloaded: 1519 file(s) [attempted 1519/8690 = 17%, 115 KB/s], Decompressed: 493[K
+Downloaded: 1531 file(s) [attempted 1531/8690 = 17%, 242 KB/s], Decompressed: 493[K
+Downloaded: 1541 file(s) [attempted 1541/8690 = 17%, 80 KB/s], Decompressed: 493[K
+Downloaded: 1563 file(s) [attempted 1563/8690 = 17%, 66 KB/s], Decompressed: 493[K
+Downloaded: 1576 file(s) [attempted 1576/8690 = 18%, 374 KB/s], Decompressed: 493[K
+Downloaded: 1605 file(s) [attempted 1605/8690 = 18%, 437 KB/s], Decompressed: 969[K
+Downloaded: 1663 file(s) [attempted 1663/8690 = 19%, 174 KB/s], Decompressed: 969[K
+Downloaded: 1674 file(s) [attempted 1674/8690 = 19%, 1441 KB/s], Decompressed: 969[K
+Downloaded: 1693 file(s) [attempted 1693/8690 = 19%, 252 KB/s], Decompressed: 969[K
+Downloaded: 1711 file(s) [attempted 1711/8690 = 19%, 267 KB/s], Decompressed: 969[K
+Downloaded: 1725 file(s) [attempted 1725/8690 = 19%, 157 KB/s], Decompressed: 969[K
+Downloaded: 1728 file(s) [attempted 1728/8690 = 19%, 464 KB/s], Decompressed: 969[K
+Downloaded: 1737 file(s) [attempted 1737/8690 = 19%, 182 KB/s], Decompressed: 969[K
+Downloaded: 1770 file(s) [attempted 1770/8690 = 20%, 22 KB/s], Decompressed: 969[K
+Downloaded: 1778 file(s) [attempted 1778/8690 = 20%, 235 KB/s], Decompressed: 969[K
+Downloaded: 1789 file(s) [attempted 1789/8690 = 20%, 437 KB/s], Decompressed: 969[K
+Downloaded: 1791 file(s) [attempted 1791/8690 = 20%, 44 KB/s], Decompressed: 969[K
+Downloaded: 1817 file(s) [attempted 1817/8690 = 20%, 14 KB/s], Decompressed: 969[K
+Downloaded: 1821 file(s) [attempted 1821/8690 = 20%, 57 KB/s], Decompressed: 969[K
+Downloaded: 1847 file(s) [attempted 1847/8690 = 21%, 1447 KB/s], Decompressed: 969[K
+Downloaded: 1865 file(s) [attempted 1865/8690 = 21%, 1431 KB/s], Decompressed: 969[K
+Downloaded: 1873 file(s) [attempted 1873/8690 = 21%, 445 KB/s], Decompressed: 969[K
+Downloaded: 1883 file(s) [attempted 1883/8690 = 21%, 386 KB/s], Decompressed: 969[K
+Downloaded: 1898 file(s) [attempted 1898/8690 = 21%, 62 KB/s], Decompressed: 969[K
+Downloaded: 1909 file(s) [attempted 1909/8690 = 21%, 132 KB/s], Decompressed: 969[K
+Downloaded: 1939 file(s) [attempted 1939/8690 = 22%, 609 KB/s], Decompressed: 969[K
+Downloaded: 1956 file(s) [attempted 1956/8690 = 22%, 58 KB/s], Decompressed: 969[K
+Downloaded: 1995 file(s) [attempted 1995/8690 = 22%, 849 KB/s], Decompressed: 969[K
+Downloaded: 2044 file(s) [attempted 2044/8690 = 23%, 191 KB/s], Decompressed: 969[K
+Downloaded: 2119 file(s) [attempted 2119/8690 = 24%, 733 KB/s], Decompressed: 1585[K
+Downloaded: 2168 file(s) [attempted 2168/8690 = 24%, 841 KB/s], Decompressed: 1585[K
+Downloaded: 2186 file(s) [attempted 2186/8690 = 25%, 687 KB/s], Decompressed: 1585[K
+Downloaded: 2191 file(s) [attempted 2191/8690 = 25%, 1431 KB/s], Decompressed: 1585[K
+Downloaded: 2211 file(s) [attempted 2211/8690 = 25%, 187 KB/s], Decompressed: 1585[K
+Downloaded: 2216 file(s) [attempted 2216/8690 = 25%, 432 KB/s], Decompressed: 1585[K
+Downloaded: 2235 file(s) [attempted 2235/8690 = 25%, 88 KB/s], Decompressed: 1585[K
+Downloaded: 2242 file(s) [attempted 2242/8690 = 25%, 36 KB/s], Decompressed: 1585[K
+Downloaded: 2267 file(s) [attempted 2267/8690 = 26%, 5 KB/s], Decompressed: 1585[K
+Downloaded: 2305 file(s) [attempted 2305/8690 = 26%, 665 KB/s], Decompressed: 1585[K
+Downloaded: 2333 file(s) [attempted 2333/8690 = 26%, 762 KB/s], Decompressed: 1585[K
+Downloaded: 2342 file(s) [attempted 2342/8690 = 26%, 556 KB/s], Decompressed: 1585[K
+Downloaded: 2379 file(s) [attempted 2379/8690 = 27%, 503 KB/s], Decompressed: 1585[K
+Downloaded: 2410 file(s) [attempted 2410/8690 = 27%, 185 KB/s], Decompressed: 1585[K
+Downloaded: 2465 file(s) [attempted 2465/8690 = 28%, 1209 KB/s], Decompressed: 2071[K
+Downloaded: 2526 file(s) [attempted 2526/8690 = 29%, 1113 KB/s], Decompressed: 2071[K
+Downloaded: 2586 file(s) [attempted 2586/8690 = 29%, 479 KB/s], Decompressed: 2071[K
+Downloaded: 2600 file(s) [attempted 2600/8690 = 29%, 498 KB/s], Decompressed: 2071[K
+Downloaded: 2612 file(s) [attempted 2612/8690 = 30%, 151 KB/s], Decompressed: 2071[K
+Downloaded: 2616 file(s) [attempted 2616/8690 = 30%, 92 KB/s], Decompressed: 2071[K
+Downloaded: 2635 file(s) [attempted 2635/8690 = 30%, 109 KB/s], Decompressed: 2071[K
+Downloaded: 2654 file(s) [attempted 2654/8690 = 30%, 59 KB/s], Decompressed: 2071[K
+Downloaded: 2663 file(s) [attempted 2663/8690 = 30%, 336 KB/s], Decompressed: 2071[K
+Downloaded: 2670 file(s) [attempted 2670/8690 = 30%, 104 KB/s], Decompressed: 2071[K
+Downloaded: 2677 file(s) [attempted 2677/8690 = 30%, 93 KB/s], Decompressed: 2071[K
+Downloaded: 2685 file(s) [attempted 2685/8690 = 30%, 12 KB/s], Decompressed: 2071[K
+Downloaded: 2700 file(s) [attempted 2700/8690 = 31%, 70 KB/s], Decompressed: 2071[K
+Downloaded: 2727 file(s) [attempted 2727/8690 = 31%, 12 KB/s], Decompressed: 2071[K
+Downloaded: 2730 file(s) [attempted 2730/8690 = 31%, 1818 KB/s], Decompressed: 2071[K
+Downloaded: 2745 file(s) [attempted 2745/8690 = 31%, 482 KB/s], Decompressed: 2071[K
+Downloaded: 2764 file(s) [attempted 2764/8690 = 31%, 118 KB/s], Decompressed: 2071[K
+Downloaded: 2779 file(s) [attempted 2779/8690 = 31%, 22 KB/s], Decompressed: 2412[K
+Downloaded: 2837 file(s) [attempted 2837/8690 = 32%, 1296 KB/s], Decompressed: 2412[K
+Downloaded: 2859 file(s) [attempted 2859/8690 = 32%, 209 KB/s], Decompressed: 2412[K
+Downloaded: 2864 file(s) [attempted 2864/8690 = 32%, 146 KB/s], Decompressed: 2412[K
+Downloaded: 2871 file(s) [attempted 2871/8690 = 33%, 76 KB/s], Decompressed: 2412[K
+Downloaded: 2884 file(s) [attempted 2884/8690 = 33%, 644 KB/s], Decompressed: 2412[K
+Downloaded: 2885 file(s) [attempted 2885/8690 = 33%, 113 KB/s], Decompressed: 2412[K
+Downloaded: 2891 file(s) [attempted 2891/8690 = 33%, 4 KB/s], Decompressed: 2412[K
+Downloaded: 2909 file(s) [attempted 2909/8690 = 33%, 16 KB/s], Decompressed: 2412[K
+Downloaded: 2915 file(s) [attempted 2915/8690 = 33%, 11 KB/s], Decompressed: 2412[K
+Downloaded: 2916 file(s) [attempted 2916/8690 = 33%, 18 KB/s], Decompressed: 2412[K
+Downloaded: 2921 file(s) [attempted 2921/8690 = 33%, 36 KB/s], Decompressed: 2412[K
+Downloaded: 2947 file(s) [attempted 2947/8690 = 33%, 5 KB/s], Decompressed: 2412[K
+Downloaded: 2987 file(s) [attempted 2987/8690 = 34%, 902 KB/s], Decompressed: 2412[K
+Downloaded: 3003 file(s) [attempted 3003/8690 = 34%, 177 KB/s], Decompressed: 2412[K
+Downloaded: 3005 file(s) [attempted 3005/8690 = 34%, 835 KB/s], Decompressed: 2412[K
+Downloaded: 3059 file(s) [attempted 3059/8690 = 35%, 1962 KB/s], Decompressed: 2773[K
+Downloaded: 3080 file(s) [attempted 3080/8690 = 35%, 726 KB/s], Decompressed: 2773[K
+Downloaded: 3120 file(s) [attempted 3120/8690 = 35%, 468 KB/s], Decompressed: 2773[K
+Downloaded: 3146 file(s) [attempted 3146/8690 = 36%, 43 KB/s], Decompressed: 2773[K
+Downloaded: 3147 file(s) [attempted 3147/8690 = 36%, 486 KB/s], Decompressed: 2773[K
+Downloaded: 3161 file(s) [attempted 3161/8690 = 36%, 297 KB/s], Decompressed: 2773[K
+Downloaded: 3167 file(s) [attempted 3167/8690 = 36%, 83 KB/s], Decompressed: 2773[K
+Downloaded: 3174 file(s) [attempted 3174/8690 = 36%, 617 KB/s], Decompressed: 2773[K
+Downloaded: 3197 file(s) [attempted 3197/8690 = 36%, 34 KB/s], Decompressed: 2773[K
+Downloaded: 3201 file(s) [attempted 3201/8690 = 36%, 461 KB/s], Decompressed: 2773[K
+Downloaded: 3213 file(s) [attempted 3213/8690 = 36%, 303 KB/s], Decompressed: 2773[K
+Downloaded: 3228 file(s) [attempted 3228/8690 = 37%, 460 KB/s], Decompressed: 2773[K
+Downloaded: 3236 file(s) [attempted 3236/8690 = 37%, 90 KB/s], Decompressed: 2773[K
+Downloaded: 3249 file(s) [attempted 3249/8690 = 37%, 236 KB/s], Decompressed: 2773[K
+Downloaded: 3264 file(s) [attempted 3264/8690 = 37%, 431 KB/s], Decompressed: 2773[K
+Downloaded: 3270 file(s) [attempted 3270/8690 = 37%, 115 KB/s], Decompressed: 2773[K
+Downloaded: 3300 file(s) [attempted 3300/8690 = 37%, 69 KB/s], Decompressed: 2773[K
+Downloaded: 3315 file(s) [attempted 3315/8690 = 38%, 91 KB/s], Decompressed: 3014[K
+Downloaded: 3336 file(s) [attempted 3336/8690 = 38%, 122 KB/s], Decompressed: 3014[K
+Downloaded: 3348 file(s) [attempted 3348/8690 = 38%, 87 KB/s], Decompressed: 3014[K
+Downloaded: 3378 file(s) [attempted 3378/8690 = 38%, 525 KB/s], Decompressed: 3014[K
+Downloaded: 3387 file(s) [attempted 3387/8690 = 38%, 70 KB/s], Decompressed: 3014[K
+Downloaded: 3401 file(s) [attempted 3401/8690 = 39%, 908 KB/s], Decompressed: 3014[K
+Downloaded: 3426 file(s) [attempted 3426/8690 = 39%, 202 KB/s], Decompressed: 3014[K
+Downloaded: 3436 file(s) [attempted 3436/8690 = 39%, 12 KB/s], Decompressed: 3014[K
+Downloaded: 3455 file(s) [attempted 3455/8690 = 39%, 41 KB/s], Decompressed: 3014[K
+Downloaded: 3487 file(s) [attempted 3487/8690 = 40%, 44 KB/s], Decompressed: 3014[K
+Downloaded: 3493 file(s) [attempted 3493/8690 = 40%, 1135 KB/s], Decompressed: 3014[K
+Downloaded: 3512 file(s) [attempted 3512/8690 = 40%, 108 KB/s], Decompressed: 3014[K
+Downloaded: 3543 file(s) [attempted 3543/8690 = 40%, 240 KB/s], Decompressed: 3014[K
+Downloaded: 3572 file(s) [attempted 3572/8690 = 41%, 662 KB/s], Decompressed: 3014[K
+Downloaded: 3586 file(s) [attempted 3586/8690 = 41%, 39 KB/s], Decompressed: 3014[K
+Downloaded: 3611 file(s) [attempted 3611/8690 = 41%, 444 KB/s], Decompressed: 3014[K
+Downloaded: 3619 file(s) [attempted 3619/8690 = 41%, 172 KB/s], Decompressed: 3014[K
+Downloaded: 3652 file(s) [attempted 3652/8690 = 42%, 171 KB/s], Decompressed: 3315[K
+Downloaded: 3663 file(s) [attempted 3663/8690 = 42%, 297 KB/s], Decompressed: 3315[K
+Downloaded: 3666 file(s) [attempted 3666/8690 = 42%, 756 KB/s], Decompressed: 3315[K
+Downloaded: 3673 file(s) [attempted 3673/8690 = 42%, 274 KB/s], Decompressed: 3315[K
+Downloaded: 3696 file(s) [attempted 3696/8690 = 42%, 316 KB/s], Decompressed: 3315[K
+Downloaded: 3705 file(s) [attempted 3705/8690 = 42%, 153 KB/s], Decompressed: 3315[K
+Downloaded: 3735 file(s) [attempted 3735/8690 = 42%, 77 KB/s], Decompressed: 3315[K
+Downloaded: 3740 file(s) [attempted 3740/8690 = 43%, 258 KB/s], Decompressed: 3315[K
+Downloaded: 3746 file(s) [attempted 3746/8690 = 43%, 223 KB/s], Decompressed: 3315[K
+Downloaded: 3759 file(s) [attempted 3759/8690 = 43%, 186 KB/s], Decompressed: 3315[K
+Downloaded: 3776 file(s) [attempted 3776/8690 = 43%, 339 KB/s], Decompressed: 3315[K
+Downloaded: 3782 file(s) [attempted 3782/8690 = 43%, 91 KB/s], Decompressed: 3315[K
+Downloaded: 3792 file(s) [attempted 3792/8690 = 43%, 17 KB/s], Decompressed: 3315[K
+Downloaded: 3805 file(s) [attempted 3805/8690 = 43%, 61 KB/s], Decompressed: 3315[K
+Downloaded: 3814 file(s) [attempted 3814/8690 = 43%, 326 KB/s], Decompressed: 3315[K
+Downloaded: 3824 file(s) [attempted 3824/8690 = 44%, 37 KB/s], Decompressed: 3315[K
+Downloaded: 3836 file(s) [attempted 3836/8690 = 44%, 73 KB/s], Decompressed: 3315[K
+Downloaded: 3854 file(s) [attempted 3854/8690 = 44%, 22 KB/s], Decompressed: 3315[K
+Downloaded: 3866 file(s) [attempted 3866/8690 = 44%, 212 KB/s], Decompressed: 3315[K
+Downloaded: 3885 file(s) [attempted 3885/8690 = 44%, 419 KB/s], Decompressed: 3315[K
+Downloaded: 3900 file(s) [attempted 3900/8690 = 44%, 229 KB/s], Decompressed: 3315[K
+Downloaded: 3924 file(s) [attempted 3924/8690 = 45%, 59 KB/s], Decompressed: 3315[K
+Downloaded: 3933 file(s) [attempted 3933/8690 = 45%, 181 KB/s], Decompressed: 3315[K
+Downloaded: 3937 file(s) [attempted 3937/8690 = 45%, 353 KB/s], Decompressed: 3315[K
+Downloaded: 3948 file(s) [attempted 3948/8690 = 45%, 42 KB/s], Decompressed: 3315[K
+Downloaded: 3957 file(s) [attempted 3957/8690 = 45%, 25 KB/s], Decompressed: 3315[K
+Downloaded: 4000 file(s) [attempted 4000/8690 = 46%, 895 KB/s], Decompressed: 3315[K
+Downloaded: 4043 file(s) [attempted 4043/8690 = 46%, 480 KB/s], Decompressed: 3315[K
+Downloaded: 4094 file(s) [attempted 4094/8690 = 47%, 420 KB/s], Decompressed: 3645[K
+Downloaded: 4111 file(s) [attempted 4111/8690 = 47%, 383 KB/s], Decompressed: 3645[K
+Downloaded: 4124 file(s) [attempted 4124/8690 = 47%, 97 KB/s], Decompressed: 3645[K
+Downloaded: 4155 file(s) [attempted 4155/8690 = 47%, 935 KB/s], Decompressed: 3645[K
+Downloaded: 4187 file(s) [attempted 4187/8690 = 48%, 799 KB/s], Decompressed: 3645[K
+Downloaded: 4189 file(s) [attempted 4189/8690 = 48%, 93 KB/s], Decompressed: 3645[K
+Downloaded: 4213 file(s) [attempted 4213/8690 = 48%, 152 KB/s], Decompressed: 3645[K
+Downloaded: 4218 file(s) [attempted 4218/8690 = 48%, 292 KB/s], Decompressed: 3645[K
+Downloaded: 4222 file(s) [attempted 4222/8690 = 48%, 119 KB/s], Decompressed: 3645[K
+Downloaded: 4236 file(s) [attempted 4236/8690 = 48%, 54 KB/s], Decompressed: 3645[K
+Downloaded: 4251 file(s) [attempted 4251/8690 = 48%, 60 KB/s], Decompressed: 3645[K
+Downloaded: 4260 file(s) [attempted 4260/8690 = 49%, 48 KB/s], Decompressed: 3645[K
+Downloaded: 4270 file(s) [attempted 4270/8690 = 49%, 43 KB/s], Decompressed: 3645[K
+Downloaded: 4287 file(s) [attempted 4287/8690 = 49%, 206 KB/s], Decompressed: 3645[K
+Downloaded: 4323 file(s) [attempted 4323/8690 = 49%, 808 KB/s], Decompressed: 3645[K
+Downloaded: 4337 file(s) [attempted 4337/8690 = 49%, 798 KB/s], Decompressed: 3645[K
+Downloaded: 4338 file(s) [attempted 4338/8690 = 49%, 472 KB/s], Decompressed: 3645[K
+Downloaded: 4357 file(s) [attempted 4357/8690 = 50%, 89 KB/s], Decompressed: 3645[K
+Downloaded: 4367 file(s) [attempted 4367/8690 = 50%, 28 KB/s], Decompressed: 3645[K
+Downloaded: 4372 file(s) [attempted 4372/8690 = 50%, 16 KB/s], Decompressed: 3645[K
+Downloaded: 4385 file(s) [attempted 4385/8690 = 50%, 20 KB/s], Decompressed: 3645[K
+Downloaded: 4393 file(s) [attempted 4393/8690 = 50%, 232 KB/s], Decompressed: 3645[K
+Downloaded: 4399 file(s) [attempted 4399/8690 = 50%, 979 KB/s], Decompressed: 3645[K
+Downloaded: 4406 file(s) [attempted 4406/8690 = 50%, 842 KB/s], Decompressed: 3645[K
+Downloaded: 4420 file(s) [attempted 4420/8690 = 50%, 384 KB/s], Decompressed: 3645[K
+Downloaded: 4437 file(s) [attempted 4437/8690 = 51%, 332 KB/s], Decompressed: 3645[K
+Downloaded: 4455 file(s) [attempted 4455/8690 = 51%, 26 KB/s], Decompressed: 4083[K
+Downloaded: 4487 file(s) [attempted 4487/8690 = 51%, 311 KB/s], Decompressed: 4083[K
+Downloaded: 4506 file(s) [attempted 4506/8690 = 51%, 544 KB/s], Decompressed: 4083[K
+Downloaded: 4515 file(s) [attempted 4515/8690 = 51%, 614 KB/s], Decompressed: 4083[K
+Downloaded: 4518 file(s) [attempted 4518/8690 = 51%, 233 KB/s], Decompressed: 4083[K
+Downloaded: 4533 file(s) [attempted 4533/8690 = 52%, 463 KB/s], Decompressed: 4083[K
+Downloaded: 4541 file(s) [attempted 4541/8690 = 52%, 500 KB/s], Decompressed: 4083[K
+Downloaded: 4549 file(s) [attempted 4549/8690 = 52%, 874 KB/s], Decompressed: 4083[K
+Downloaded: 4558 file(s) [attempted 4558/8690 = 52%, 4 KB/s], Decompressed: 4083[K
+Downloaded: 4559 file(s) [attempted 4559/8690 = 52%, 10 KB/s], Decompressed: 4083[K
+Downloaded: 4572 file(s) [attempted 4572/8690 = 52%, 164 KB/s], Decompressed: 4083[K
+Downloaded: 4594 file(s) [attempted 4594/8690 = 52%, 117 KB/s], Decompressed: 4083[K
+Downloaded: 4606 file(s) [attempted 4606/8690 = 53%, 101 KB/s], Decompressed: 4083[K
+Downloaded: 4619 file(s) [attempted 4619/8690 = 53%, 198 KB/s], Decompressed: 4083[K
+Downloaded: 4632 file(s) [attempted 4632/8690 = 53%, 261 KB/s], Decompressed: 4083[K
+Downloaded: 4648 file(s) [attempted 4648/8690 = 53%, 152 KB/s], Decompressed: 4083[K
+Downloaded: 4662 file(s) [attempted 4662/8690 = 53%, 805 KB/s], Decompressed: 4083[K
+Downloaded: 4675 file(s) [attempted 4675/8690 = 53%, 33 KB/s], Decompressed: 4083[K
+Downloaded: 4680 file(s) [attempted 4680/8690 = 53%, 331 KB/s], Decompressed: 4083[K
+Downloaded: 4704 file(s) [attempted 4704/8690 = 54%, 165 KB/s], Decompressed: 4083[K
+Downloaded: 4715 file(s) [attempted 4715/8690 = 54%, 327 KB/s], Decompressed: 4083[K
+Downloaded: 4720 file(s) [attempted 4720/8690 = 54%, 34 KB/s], Decompressed: 4083[K
+Downloaded: 4722 file(s) [attempted 4722/8690 = 54%, 401 KB/s], Decompressed: 4083[K
+Downloaded: 4748 file(s) [attempted 4748/8690 = 54%, 250 KB/s], Decompressed: 4083[K
+Downloaded: 4757 file(s) [attempted 4757/8690 = 54%, 38 KB/s], Decompressed: 4455[K
+Downloaded: 4819 file(s) [attempted 4819/8690 = 55%, 640 KB/s], Decompressed: 4455[K
+Downloaded: 4838 file(s) [attempted 4838/8690 = 55%, 10 KB/s], Decompressed: 4455[K
+Downloaded: 4871 file(s) [attempted 4871/8690 = 56%, 126 KB/s], Decompressed: 4455[K
+Downloaded: 4881 file(s) [attempted 4881/8690 = 56%, 523 KB/s], Decompressed: 4455[K
+Downloaded: 4891 file(s) [attempted 4891/8690 = 56%, 244 KB/s], Decompressed: 4455[K
+Downloaded: 4899 file(s) [attempted 4899/8690 = 56%, 1219 KB/s], Decompressed: 4455[K
+Downloaded: 4901 file(s) [attempted 4901/8690 = 56%, 671 KB/s], Decompressed: 4455[K
+Downloaded: 4925 file(s) [attempted 4925/8690 = 56%, 24 KB/s], Decompressed: 4455[K
+Downloaded: 4944 file(s) [attempted 4944/8690 = 56%, 88 KB/s], Decompressed: 4455[K
+Downloaded: 4950 file(s) [attempted 4950/8690 = 56%, 155 KB/s], Decompressed: 4455[K
+Downloaded: 4978 file(s) [attempted 4978/8690 = 57%, 171 KB/s], Decompressed: 4455[K
+Downloaded: 5026 file(s) [attempted 5026/8690 = 57%, 197 KB/s], Decompressed: 4455[K
+Downloaded: 5037 file(s) [attempted 5037/8690 = 57%, 68 KB/s], Decompressed: 4455[K
+Downloaded: 5047 file(s) [attempted 5047/8690 = 58%, 155 KB/s], Decompressed: 4455[K
+Downloaded: 5048 file(s) [attempted 5048/8690 = 58%, 482 KB/s], Decompressed: 4455[K
+Downloaded: 5093 file(s) [attempted 5093/8690 = 58%, 285 KB/s], Decompressed: 4753[K
+Downloaded: 5125 file(s) [attempted 5125/8690 = 58%, 683 KB/s], Decompressed: 4753[K
+Downloaded: 5166 file(s) [attempted 5166/8690 = 59%, 518 KB/s], Decompressed: 4753[K
+Downloaded: 5202 file(s) [attempted 5202/8690 = 59%, 897 KB/s], Decompressed: 4753[K
+Downloaded: 5209 file(s) [attempted 5209/8690 = 59%, 101 KB/s], Decompressed: 4753[K
+Downloaded: 5213 file(s) [attempted 5213/8690 = 59%, 97 KB/s], Decompressed: 4753[K
+Downloaded: 5219 file(s) [attempted 5219/8690 = 60%, 451 KB/s], Decompressed: 4753[K
+Downloaded: 5236 file(s) [attempted 5236/8690 = 60%, 15 KB/s], Decompressed: 4753[K
+Downloaded: 5248 file(s) [attempted 5248/8690 = 60%, 6 KB/s], Decompressed: 4753[K
+Downloaded: 5255 file(s) [attempted 5255/8690 = 60%, 51 KB/s], Decompressed: 4753[K
+Downloaded: 5269 file(s) [attempted 5269/8690 = 60%, 58 KB/s], Decompressed: 5086[K
+Downloaded: 5297 file(s) [attempted 5297/8690 = 60%, 4 KB/s], Decompressed: 5086[K
+Downloaded: 5307 file(s) [attempted 5307/8690 = 61%, 27 KB/s], Decompressed: 5086[K
+Downloaded: 5332 file(s) [attempted 5332/8690 = 61%, 205 KB/s], Decompressed: 5086[K
+Downloaded: 5351 file(s) [attempted 5351/8690 = 61%, 41 KB/s], Decompressed: 5086[K
+Downloaded: 5361 file(s) [attempted 5361/8690 = 61%, 50 KB/s], Decompressed: 5086[K
+Downloaded: 5376 file(s) [attempted 5376/8690 = 61%, 1460 KB/s], Decompressed: 5086[K
+Downloaded: 5381 file(s) [attempted 5381/8690 = 61%, 170 KB/s], Decompressed: 5086[K
+Downloaded: 5409 file(s) [attempted 5409/8690 = 62%, 360 KB/s], Decompressed: 5086[K
+Downloaded: 5418 file(s) [attempted 5418/8690 = 62%, 166 KB/s], Decompressed: 5086[K
+Downloaded: 5428 file(s) [attempted 5428/8690 = 62%, 666 KB/s], Decompressed: 5269[K
+Downloaded: 5455 file(s) [attempted 5455/8690 = 62%, 536 KB/s], Decompressed: 5269[K
+Downloaded: 5470 file(s) [attempted 5470/8690 = 62%, 55 KB/s], Decompressed: 5269[K
+Downloaded: 5481 file(s) [attempted 5481/8690 = 63%, 226 KB/s], Decompressed: 5269[K
+Downloaded: 5508 file(s) [attempted 5508/8690 = 63%, 156 KB/s], Decompressed: 5269[K
+Downloaded: 5530 file(s) [attempted 5530/8690 = 63%, 151 KB/s], Decompressed: 5269[K
+Downloaded: 5539 file(s) [attempted 5539/8690 = 63%, 411 KB/s], Decompressed: 5269[K
+Downloaded: 5554 file(s) [attempted 5554/8690 = 63%, 301 KB/s], Decompressed: 5269[K
+Downloaded: 5558 file(s) [attempted 5558/8690 = 63%, 145 KB/s], Decompressed: 5269[K
+Downloaded: 5578 file(s) [attempted 5578/8690 = 64%, 209 KB/s], Decompressed: 5269[K
+Downloaded: 5582 file(s) [attempted 5582/8690 = 64%, 665 KB/s], Decompressed: 5269[K
+Downloaded: 5617 file(s) [attempted 5617/8690 = 64%, 467 KB/s], Decompressed: 5428[K
+Downloaded: 5623 file(s) [attempted 5623/8690 = 64%, 133 KB/s], Decompressed: 5428[K
+Downloaded: 5655 file(s) [attempted 5655/8690 = 65%, 103 KB/s], Decompressed: 5428[K
+Downloaded: 5669 file(s) [attempted 5669/8690 = 65%, 400 KB/s], Decompressed: 5428[K
+Downloaded: 5688 file(s) [attempted 5688/8690 = 65%, 36 KB/s], Decompressed: 5428[K
+Downloaded: 5702 file(s) [attempted 5702/8690 = 65%, 315 KB/s], Decompressed: 5428[K
+Downloaded: 5726 file(s) [attempted 5726/8690 = 65%, 916 KB/s], Decompressed: 5428[K
+Downloaded: 5750 file(s) [attempted 5750/8690 = 66%, 1299 KB/s], Decompressed: 5428[K
+Downloaded: 5790 file(s) [attempted 5790/8690 = 66%, 491 KB/s], Decompressed: 5428[K
+Downloaded: 5815 file(s) [attempted 5815/8690 = 66%, 433 KB/s], Decompressed: 5428[K
+Downloaded: 5844 file(s) [attempted 5844/8690 = 67%, 1035 KB/s], Decompressed: 5583[K
+Downloaded: 5873 file(s) [attempted 5873/8690 = 67%, 511 KB/s], Decompressed: 5583[K
+Downloaded: 5876 file(s) [attempted 5876/8690 = 67%, 194 KB/s], Decompressed: 5583[K
+Downloaded: 5897 file(s) [attempted 5897/8690 = 67%, 10 KB/s], Decompressed: 5583[K
+Downloaded: 5902 file(s) [attempted 5902/8690 = 67%, 15 KB/s], Decompressed: 5583[K
+Downloaded: 5930 file(s) [attempted 5930/8690 = 68%, 525 KB/s], Decompressed: 5583[K
+Downloaded: 5931 file(s) [attempted 5931/8690 = 68%, 73 KB/s], Decompressed: 5583[K
+Downloaded: 5952 file(s) [attempted 5952/8690 = 68%, 8 KB/s], Decompressed: 5583[K
+Downloaded: 5973 file(s) [attempted 5973/8690 = 68%, 200 KB/s], Decompressed: 5583[K
+Downloaded: 6008 file(s) [attempted 6008/8690 = 69%, 331 KB/s], Decompressed: 5583[K
+Downloaded: 6038 file(s) [attempted 6038/8690 = 69%, 96 KB/s], Decompressed: 5843[K
+Downloaded: 6042 file(s) [attempted 6042/8690 = 69%, 171 KB/s], Decompressed: 5843[K
+Downloaded: 6045 file(s) [attempted 6045/8690 = 69%, 336 KB/s], Decompressed: 5843[K
+Downloaded: 6055 file(s) [attempted 6055/8690 = 69%, 694 KB/s], Decompressed: 5843[K
+Downloaded: 6065 file(s) [attempted 6065/8690 = 69%, 20 KB/s], Decompressed: 5843[K
+Downloaded: 6082 file(s) [attempted 6082/8690 = 69%, 38 KB/s], Decompressed: 5843[K
+Downloaded: 6097 file(s) [attempted 6097/8690 = 70%, 3 KB/s], Decompressed: 5843[K
+Downloaded: 6099 file(s) [attempted 6099/8690 = 70%, 53 KB/s], Decompressed: 5843[K
+Downloaded: 6114 file(s) [attempted 6114/8690 = 70%, 183 KB/s], Decompressed: 5843[K
+Downloaded: 6139 file(s) [attempted 6139/8690 = 70%, 10 KB/s], Decompressed: 5843[K
+Downloaded: 6172 file(s) [attempted 6172/8690 = 71%, 338 KB/s], Decompressed: 6024[K
+Downloaded: 6206 file(s) [attempted 6206/8690 = 71%, 92 KB/s], Decompressed: 6024[K
+Downloaded: 6209 file(s) [attempted 6209/8690 = 71%, 1059 KB/s], Decompressed: 6024[K
+Downloaded: 6215 file(s) [attempted 6215/8690 = 71%, 111 KB/s], Decompressed: 6024[K
+Downloaded: 6223 file(s) [attempted 6223/8690 = 71%, 369 KB/s], Decompressed: 6146[K
+Downloaded: 6241 file(s) [attempted 6241/8690 = 71%, 39 KB/s], Decompressed: 6146[K
+Downloaded: 6258 file(s) [attempted 6258/8690 = 72%, 48 KB/s], Decompressed: 6146[K
+Downloaded: 6267 file(s) [attempted 6267/8690 = 72%, 686 KB/s], Decompressed: 6146[K
+Downloaded: 6282 file(s) [attempted 6282/8690 = 72%, 135 KB/s], Decompressed: 6223[K
+Downloaded: 6316 file(s) [attempted 6316/8690 = 72%, 300 KB/s], Decompressed: 6223[K
+Downloaded: 6328 file(s) [attempted 6328/8690 = 72%, 93 KB/s], Decompressed: 6223[K
+Downloaded: 6351 file(s) [attempted 6351/8690 = 73%, 232 KB/s], Decompressed: 6223[K
+Downloaded: 6386 file(s) [attempted 6386/8690 = 73%, 36 KB/s], Decompressed: 6223[K
+Downloaded: 6402 file(s) [attempted 6402/8690 = 73%, 311 KB/s], Decompressed: 6223[K
+Downloaded: 6412 file(s) [attempted 6412/8690 = 73%, 250 KB/s], Decompressed: 6223[K
+Downloaded: 6437 file(s) [attempted 6437/8690 = 74%, 549 KB/s], Decompressed: 6223[K
+Downloaded: 6488 file(s) [attempted 6488/8690 = 74%, 227 KB/s], Decompressed: 6223[K
+Downloaded: 6539 file(s) [attempted 6539/8690 = 75%, 974 KB/s], Decompressed: 6279[K
+Downloaded: 6578 file(s) [attempted 6578/8690 = 75%, 255 KB/s], Decompressed: 6279[K
+Downloaded: 6584 file(s) [attempted 6584/8690 = 75%, 436 KB/s], Decompressed: 6279[K
+Downloaded: 6589 file(s) [attempted 6589/8690 = 75%, 88 KB/s], Decompressed: 6279[K
+Downloaded: 6600 file(s) [attempted 6600/8690 = 75%, 257 KB/s], Decompressed: 6279[K
+Downloaded: 6619 file(s) [attempted 6619/8690 = 76%, 22 KB/s], Decompressed: 6279[K
+Downloaded: 6630 file(s) [attempted 6630/8690 = 76%, 58 KB/s], Decompressed: 6279[K
+Downloaded: 6638 file(s) [attempted 6638/8690 = 76%, 48 KB/s], Decompressed: 6279[K
+Downloaded: 6651 file(s) [attempted 6651/8690 = 76%, 189 KB/s], Decompressed: 6279[K
+Downloaded: 6653 file(s) [attempted 6653/8690 = 76%, 263 KB/s], Decompressed: 6279[K
+Downloaded: 6664 file(s) [attempted 6664/8690 = 76%, 780 KB/s], Decompressed: 6279[K
+Downloaded: 6673 file(s) [attempted 6673/8690 = 76%, 739 KB/s], Decompressed: 6279[K
+Downloaded: 6691 file(s) [attempted 6691/8690 = 76%, 91 KB/s], Decompressed: 6279[K
+Downloaded: 6700 file(s) [attempted 6700/8690 = 77%, 12 KB/s], Decompressed: 6279[K
+Downloaded: 6721 file(s) [attempted 6721/8690 = 77%, 29 KB/s], Decompressed: 6279[K
+Downloaded: 6731 file(s) [attempted 6731/8690 = 77%, 107 KB/s], Decompressed: 6279[K
+Downloaded: 6740 file(s) [attempted 6740/8690 = 77%, 208 KB/s], Decompressed: 6279[K
+Downloaded: 6788 file(s) [attempted 6788/8690 = 78%, 1565 KB/s], Decompressed: 6526[K
+Downloaded: 6793 file(s) [attempted 6793/8690 = 78%, 570 KB/s], Decompressed: 6526[K
+Downloaded: 6795 file(s) [attempted 6795/8690 = 78%, 150 KB/s], Decompressed: 6526[K
+Downloaded: 6827 file(s) [attempted 6827/8690 = 78%, 244 KB/s], Decompressed: 6526[K
+Downloaded: 6859 file(s) [attempted 6859/8690 = 78%, 204 KB/s], Decompressed: 6526[K
+Downloaded: 6877 file(s) [attempted 6877/8690 = 79%, 518 KB/s], Decompressed: 6526[K
+Downloaded: 6897 file(s) [attempted 6897/8690 = 79%, 115 KB/s], Decompressed: 6526[K
+Downloaded: 6909 file(s) [attempted 6909/8690 = 79%, 280 KB/s], Decompressed: 6526[K
+Downloaded: 6917 file(s) [attempted 6917/8690 = 79%, 129 KB/s], Decompressed: 6526[K
+Downloaded: 6931 file(s) [attempted 6931/8690 = 79%, 487 KB/s], Decompressed: 6526[K
+Downloaded: 6958 file(s) [attempted 6958/8690 = 80%, 23 KB/s], Decompressed: 6526[K
+Downloaded: 6963 file(s) [attempted 6963/8690 = 80%, 283 KB/s], Decompressed: 6526[K
+Downloaded: 6968 file(s) [attempted 6968/8690 = 80%, 226 KB/s], Decompressed: 6526[K
+Downloaded: 7001 file(s) [attempted 7001/8690 = 80%, 5 KB/s], Decompressed: 6526[K
+Downloaded: 7023 file(s) [attempted 7023/8690 = 80%, 344 KB/s], Decompressed: 6774[K
+Downloaded: 7055 file(s) [attempted 7055/8690 = 81%, 613 KB/s], Decompressed: 6774[K
+Downloaded: 7065 file(s) [attempted 7065/8690 = 81%, 96 KB/s], Decompressed: 6774[K
+Downloaded: 7072 file(s) [attempted 7072/8690 = 81%, 151 KB/s], Decompressed: 6774[K
+Downloaded: 7096 file(s) [attempted 7096/8690 = 81%, 18 KB/s], Decompressed: 6774[K
+Downloaded: 7121 file(s) [attempted 7121/8690 = 81%, 62 KB/s], Decompressed: 6774[K
+Downloaded: 7137 file(s) [attempted 7137/8690 = 82%, 201 KB/s], Decompressed: 6774[K
+Downloaded: 7165 file(s) [attempted 7165/8690 = 82%, 434 KB/s], Decompressed: 6774[K
+Downloaded: 7184 file(s) [attempted 7184/8690 = 82%, 61 KB/s], Decompressed: 6774[K
+Downloaded: 7191 file(s) [attempted 7191/8690 = 82%, 59 KB/s], Decompressed: 6774[K
+Downloaded: 7214 file(s) [attempted 7214/8690 = 83%, 480 KB/s], Decompressed: 6774[K
+Downloaded: 7254 file(s) [attempted 7254/8690 = 83%, 243 KB/s], Decompressed: 7007[K
+Downloaded: 7281 file(s) [attempted 7281/8690 = 83%, 401 KB/s], Decompressed: 7007[K
+Downloaded: 7287 file(s) [attempted 7287/8690 = 83%, 324 KB/s], Decompressed: 7007[K
+Downloaded: 7291 file(s) [attempted 7291/8690 = 83%, 1100 KB/s], Decompressed: 7007[K
+Downloaded: 7317 file(s) [attempted 7317/8690 = 84%, 8 KB/s], Decompressed: 7007[K
+Downloaded: 7335 file(s) [attempted 7335/8690 = 84%, 159 KB/s], Decompressed: 7007[K
+Downloaded: 7365 file(s) [attempted 7365/8690 = 84%, 68 KB/s], Decompressed: 7007[K
+Downloaded: 7414 file(s) [attempted 7414/8690 = 85%, 5124 KB/s], Decompressed: 7007[K
+Downloaded: 7421 file(s) [attempted 7421/8690 = 85%, 187 KB/s], Decompressed: 7007[K
+Downloaded: 7425 file(s) [attempted 7425/8690 = 85%, 333 KB/s], Decompressed: 7229[K
+Downloaded: 7491 file(s) [attempted 7491/8690 = 86%, 424 KB/s], Decompressed: 7229[K
+Downloaded: 7553 file(s) [attempted 7553/8690 = 86%, 251 KB/s], Decompressed: 7229[K
+Downloaded: 7575 file(s) [attempted 7575/8690 = 87%, 357 KB/s], Decompressed: 7229[K
+Downloaded: 7596 file(s) [attempted 7596/8690 = 87%, 1420 KB/s], Decompressed: 7229[K
+Downloaded: 7611 file(s) [attempted 7611/8690 = 87%, 627 KB/s], Decompressed: 7229[K
+Downloaded: 7633 file(s) [attempted 7633/8690 = 87%, 158 KB/s], Decompressed: 7229[K
+Downloaded: 7640 file(s) [attempted 7640/8690 = 87%, 135 KB/s], Decompressed: 7229[K
+Downloaded: 7652 file(s) [attempted 7652/8690 = 88%, 37 KB/s], Decompressed: 7229[K
+Downloaded: 7668 file(s) [attempted 7668/8690 = 88%, 25 KB/s], Decompressed: 7229[K
+Downloaded: 7678 file(s) [attempted 7678/8690 = 88%, 95 KB/s], Decompressed: 7229[K
+Downloaded: 7684 file(s) [attempted 7684/8690 = 88%, 55 KB/s], Decompressed: 7229[K
+Downloaded: 7689 file(s) [attempted 7689/8690 = 88%, 19 KB/s], Decompressed: 7229[K
+Downloaded: 7703 file(s) [attempted 7703/8690 = 88%, 127 KB/s], Decompressed: 7229[K
+Downloaded: 7731 file(s) [attempted 7731/8690 = 88%, 31 KB/s], Decompressed: 7229[K
+Downloaded: 7752 file(s) [attempted 7752/8690 = 89%, 458 KB/s], Decompressed: 7229[K
+Downloaded: 7774 file(s) [attempted 7774/8690 = 89%, 189 KB/s], Decompressed: 7229[K
+Downloaded: 7798 file(s) [attempted 7798/8690 = 89%, 470 KB/s], Decompressed: 7425[K
+Downloaded: 7845 file(s) [attempted 7845/8690 = 90%, 162 KB/s], Decompressed: 7425[K
+Downloaded: 7884 file(s) [attempted 7884/8690 = 90%, 483 KB/s], Decompressed: 7425[K
+Downloaded: 7887 file(s) [attempted 7887/8690 = 90%, 37 KB/s], Decompressed: 7425[K
+Downloaded: 7892 file(s) [attempted 7892/8690 = 90%, 218 KB/s], Decompressed: 7425[K
+Downloaded: 7894 file(s) [attempted 7894/8690 = 90%, 346 KB/s], Decompressed: 7425[K
+Downloaded: 7933 file(s) [attempted 7933/8690 = 91%, 87 KB/s], Decompressed: 7425[K
+Downloaded: 7948 file(s) [attempted 7948/8690 = 91%, 714 KB/s], Decompressed: 7425[K
+Downloaded: 7973 file(s) [attempted 7973/8690 = 91%, 127 KB/s], Decompressed: 7425[K
+Downloaded: 7994 file(s) [attempted 7994/8690 = 91%, 536 KB/s], Decompressed: 7425[K
+Downloaded: 8004 file(s) [attempted 8004/8690 = 92%, 543 KB/s], Decompressed: 7425[K
+Downloaded: 8012 file(s) [attempted 8012/8690 = 92%, 95 KB/s], Decompressed: 7425[K
+Downloaded: 8030 file(s) [attempted 8030/8690 = 92%, 105 KB/s], Decompressed: 7425[K
+Downloaded: 8040 file(s) [attempted 8040/8690 = 92%, 161 KB/s], Decompressed: 7425[K
+Downloaded: 8052 file(s) [attempted 8052/8690 = 92%, 555 KB/s], Decompressed: 7425[K
+Downloaded: 8059 file(s) [attempted 8059/8690 = 92%, 160 KB/s], Decompressed: 7425[K
+Downloaded: 8074 file(s) [attempted 8074/8690 = 92%, 245 KB/s], Decompressed: 7425[K
+Downloaded: 8076 file(s) [attempted 8076/8690 = 92%, 44 KB/s], Decompressed: 7425[K
+Downloaded: 8084 file(s) [attempted 8084/8690 = 93%, 201 KB/s], Decompressed: 7425[K
+Downloaded: 8091 file(s) [attempted 8091/8690 = 93%, 22 KB/s], Decompressed: 7425[K
+Downloaded: 8111 file(s) [attempted 8111/8690 = 93%, 1257 KB/s], Decompressed: 7425[K
+Downloaded: 8124 file(s) [attempted 8124/8690 = 93%, 1552 KB/s], Decompressed: 7425[K
+Downloaded: 8135 file(s) [attempted 8135/8690 = 93%, 553 KB/s], Decompressed: 7425[K
+Downloaded: 8136 file(s) [attempted 8136/8690 = 93%, 32 KB/s], Decompressed: 7425[K
+Downloaded: 8144 file(s) [attempted 8144/8690 = 93%, 20 KB/s], Decompressed: 7425[K
+Downloaded: 8163 file(s) [attempted 8163/8690 = 93%, 53 KB/s], Decompressed: 7780[K
+Downloaded: 8177 file(s) [attempted 8177/8690 = 94%, 66 KB/s], Decompressed: 7780[K
+Downloaded: 8196 file(s) [attempted 8196/8690 = 94%, 140 KB/s], Decompressed: 7780[K
+Downloaded: 8212 file(s) [attempted 8212/8690 = 94%, 165 KB/s], Decompressed: 7780[K
+Downloaded: 8230 file(s) [attempted 8230/8690 = 94%, 88 KB/s], Decompressed: 7780[K
+Downloaded: 8231 file(s) [attempted 8231/8690 = 94%, 365 KB/s], Decompressed: 7780[K
+Downloaded: 8241 file(s) [attempted 8241/8690 = 94%, 4 KB/s], Decompressed: 7780[K
+Downloaded: 8261 file(s) [attempted 8261/8690 = 95%, 55 KB/s], Decompressed: 7780[K
+Downloaded: 8283 file(s) [attempted 8283/8690 = 95%, 32 KB/s], Decompressed: 7780[K
+Downloaded: 8303 file(s) [attempted 8303/8690 = 95%, 241 KB/s], Decompressed: 7780[K
+Downloaded: 8308 file(s) [attempted 8308/8690 = 95%, 137 KB/s], Decompressed: 7780[K
+Downloaded: 8331 file(s) [attempted 8331/8690 = 95%, 316 KB/s], Decompressed: 7780[K
+Downloaded: 8344 file(s) [attempted 8344/8690 = 96%, 112 KB/s], Decompressed: 7780[K
+Downloaded: 8348 file(s) [attempted 8348/8690 = 96%, 14 KB/s], Decompressed: 7780[K
+Downloaded: 8356 file(s) [attempted 8356/8690 = 96%, 49 KB/s], Decompressed: 7780[K
+Downloaded: 8362 file(s) [attempted 8362/8690 = 96%, 27 KB/s], Decompressed: 7780[K
+Downloaded: 8372 file(s) [attempted 8372/8690 = 96%, 28 KB/s], Decompressed: 7780[K
+Downloaded: 8408 file(s) [attempted 8408/8690 = 96%, 20 KB/s], Decompressed: 8163[K
+Downloaded: 8454 file(s) [attempted 8454/8690 = 97%, 2999 KB/s], Decompressed: 8163[K
+Downloaded: 8493 file(s) [attempted 8493/8690 = 97%, 298 KB/s], Decompressed: 8163[K
+Downloaded: 8503 file(s) [attempted 8503/8690 = 97%, 112 KB/s], Decompressed: 8163[K
+Downloaded: 8505 file(s) [attempted 8505/8690 = 97%, 47 KB/s], Decompressed: 8163[K
+Downloaded: 8510 file(s) [attempted 8510/8690 = 97%, 207 KB/s], Decompressed: 8163[K
+Downloaded: 8515 file(s) [attempted 8515/8690 = 97%, 142 KB/s], Decompressed: 8163[K
+Downloaded: 8528 file(s) [attempted 8528/8690 = 98%, 557 KB/s], Decompressed: 8163[K
+Downloaded: 8533 file(s) [attempted 8533/8690 = 98%, 59 KB/s], Decompressed: 8163[K
+Downloaded: 8537 file(s) [attempted 8537/8690 = 98%, 109 KB/s], Decompressed: 8163[K
+Downloaded: 8552 file(s) [attempted 8552/8690 = 98%, 38 KB/s], Decompressed: 8163[K
+Downloaded: 8578 file(s) [attempted 8578/8690 = 98%, 109 KB/s], Decompressed: 8163[K
+Downloaded: 8593 file(s) [attempted 8593/8690 = 98%, 402 KB/s], Decompressed: 8163[K
+Downloaded: 8626 file(s) [attempted 8626/8690 = 99%, 78 KB/s], Decompressed: 8378[K
+Downloaded: 8662 file(s) [attempted 8662/8690 = 99%, 280 KB/s], Decompressed: 8378[K
+Downloaded: 8669 file(s) [attempted 8669/8690 = 99%, 255 KB/s], Decompressed: 8378[K
+Downloaded: 8675 file(s) [attempted 8675/8690 = 99%, 213 KB/s], Decompressed: 8378[K
+Downloaded: 8681 file(s) [attempted 8681/8690 = 99%, 62 KB/s], Decompressed: 8378[K
+Downloaded: 8689 file(s) [attempted 8689/8690 = 99%, 13 KB/s], Decompressed: 8378[K
+Downloaded: 8690 file(s) [attempted 8690/8690 = 100%, 13 KB/s], Decompressed: 8378[K
+Decompressed 8690 file(s)
+Already decompressed 8690 file(s)
+=== END cache-get exit=0 seconds=484
+=== START build 2026-11-28T16:50:37.3545642-05:00
+Γ£ö [3807/4098] Built StepMachines.Math.SparsifyTree (39s)
+Γ£ö [3808/4098] Built StepMachines.Math.Sparsify (40s)
+Γ£ö [3809/4099] Built ParityChecksStatement (40s)
+Γ£ö [3810/4101] Built ThreeSatStatement (42s)
+Γ£ö [3811/4101] Built ToTuring.TM.Tree (42s)
+Γ£ö [3812/4101] Built ToTuring.Bound (42s)
+Γ£ö [3813/4102] Built CircuitLowerBoundStatement (44s)
+Γ£ö [3814/4102] Built StepMachines.Math.SparsifyCount (44s)
+Γ£ö [3815/4102] Built StepMachines.Math.SatArith (45s)
+Γ£ö [3816/4102] Built GraphProblemsStatement (45s)
+Γ£ö [3817/4103] Built Groundwork.Net.Colouring (47s)
+Γ£ö [3818/4103] Built Paper.SecNetworks_DefFactor (41s)
+Γ£ö [3819/4133] Built StepMachines.Math.RebalanceArith (48s)
+Γ£ö [3821/4147] Built ToTuring.TM.Run (48s)
+Γ£ö [3822/4147] Built Groundwork.Net.Defs (48s)
+Γ£ö [3823/4147] Built PaddedDescent.Params (48s)
+Γ£ö [3824/4147] Built PiecesStatement (48s)
+Γ£ö [3825/4147] Built LevelsStatement (48s)
+Γ£ö [3826/4147] Built PartitionStatement (48s)
+Γ£ö [3827/4148] Built ClauseBound.Rec.Few (36s)
+Γ£ö [3828/4148] Built SparsifyWidthK.Defs (17s)
+Γ£ö [3829/4148] Built StepMachines.Math.SparsifyStep (21s)
+Γ£ö [3830/4148] Built ClauseBound.Rec.Tail (28s)
+Γ£ö [3831/4148] Built AppVariablesStatement (27s)
+Γ£ö [3832/4148] Built ToTuring.EndLemmas (29s)
+Γ£ö [3833/4149] Built ClauseBound.ParityChecks.RunDefs (36s)
+Γ£ö [3834/4149] Built StepMachines.Math.Formula (36s)
+Γ£ö [3835/4155] Built ThmEveryDeltaStatement (37s)
+Γ£ö [3836/4162] Built CircuitLowerBoundInfinitelyOftenStatement (39s)
+Γ£ö [3837/4164] Built ToTuring.TM.Frag (40s)
+Γ£ö [3838/4164] Built ThreeSatRateStatement (43s)
+Γ£ö [3839/4165] Built StepMachines.Prog.GridCount (41s)
+Γ£ö [3840/4243] Built Groundwork.Net.ColouringNet (41s)
+Γ£ö [3841/4360] Built KSatStatement (44s)
+Γ£ö [3842/4360] Built Groundwork.Net.Calculus (41s)
+Γ£ö [3843/4360] Built VariableBound.Paper.Rename.Time (42s)
+Γ£ö [3844/4361] Built StepMachines.Prog.Chunks (42s)
+Γ£ö [3845/4361] Built NetworkStatements (46s)
+Γ£ö [3846/4361] Built StepMachines.Math.SatNet (47s)
+Γ£ö [3847/4361] Built EightSquareStatement (40s)
+Γ£ö [3848/4361] Built ClauseBound.Gen.PartA (39s)
+Γ£ö [3849/4361] Built ClauseBound.Rec.Window (48s)
+Γ£ö [3850/4361] Built AppHalfPiecesStatement (35s)
+Γ£ö [3851/4361] Built StepMachines.Math.SparsifyList (25s)
+Γ£ö [3852/4361] Built ClauseBound.Boson.Defs (36s)
+Γ£ö [3853/4366] Built ClauseBound.Part.Rec (35s)
+Γ£ö [3854/4366] Built PaddedDescent.Seq (22s)
+Γ£ö [3855/4366] Built ToTuring.TM.Stacks (28s)
+Γ£ö [3856/4366] Built ClauseBound.ParityChecks.Params (37s)
+Γ£ö [3857/4366] Built PaddedDescent.Col.Colouring (37s)
+Γ£ö [3858/4366] Built ToTuring.TM.Rename (30s)
+Γ£ö [3859/4366] Built CircuitLowerBound.Defs (32s)
+Γ£ö [3860/4366] Built Groundwork.Net.Net (35s)
+Γ£ö [3861/4366] Built WidthK.Top.EndLemmas (37s)
+Γ£ö [3862/4368] Built Eight.Cor.NSETHDefs (37s)
+Γ£ö [3863/4368] Built CountKSatStatement (38s)
+Γ£ö [3864/4373] Built KSatFreeCodeStatement (38s)
+Γ£ö [3865/4373] Built PaddedDescent.RateLemmas (41s)
+Γ£ö [3866/4373] Built StepMachines.Prog.Decode (39s)
+Γ£ö [3867/4373] Built Groundwork.Cross.Bit (38s)
+Γ£ö [3868/4373] Built StepMachineStatements (35s)
+Γ£ö [3869/4373] Built StepMachines.Math.GridArith (38s)
+Γ£ö [3870/4373] Built Eight.SecCrossing_Identity (38s)
+Γ£ö [3871/4373] Built Eight.SecCrossing_Blocks (40s)
+Γ£ö [3872/4400] Built Eight.App_Pieces (41s)
+Γ£ö [3873/4400] Built ClauseBound.Rec.Defs (37s)
+Γ£ö [3874/4400] Built StepMachines.Math.SparsifyProg (30s)
+Γ£ö [3875/4400] Built GeneralPieces.Num.PartA (41s)
+Γ£ö [3876/4400] Built ToTuring.Machine.Lift (25s)
+Γ£ö [3877/4400] Built ToTuring.TM.Move (27s)
+Γ£ö [3878/4400] Built CircuitLowerBound.Interfaces (27s)
+Γ£ö [3879/4400] Built StepMachines.Math.Code (26s)
+Γ£ö [3880/4400] Built ClauseBound.Boson.Scalars (37s)
+Γ£ö [3881/4400] Built ClauseBound.Boson.Basic (36s)
+Γ£ö [3882/4400] Built ClauseBound.Part.ListP (38s)
+Γ£ö [3883/4400] Built Eight.Cor.WidthDefs (30s)
+Γ£ö [3884/4400] Built CountKSat.EndLemmas (29s)
+Γ£ö [3885/4400] Built PaperSentencesStatement (28s)
+Γ£ö [3886/4461] Built ClauseBound.Part.Bits (39s)
+Γ£ö [3887/4461] Built ClauseBoundStatement (29s)
+Γ£ö [3888/4464] Built WidthK.Decode (29s)
+Γ£ö [3889/4465] Built Groundwork.Cross.Cuts (31s)
+Γ£ö [3891/4466] Built StepMachines.Prog.Stepped (29s)
+Γ£ö [3892/4466] Built SparsifyWidthK.DefsProg (27s)
+Γ£ö [3893/4466] Built Printed.Absorb (33s)
+Γ£ö [3894/4466] Built Eight.SecCrossing_PiecesAC (35s)
+Γ£ö [3895/4478] Built ToTuring.TM.Ops (25s)
+Γ£ö [3896/4508] Built StepMachines.Math.Pull (24s)
+Γ£ö [3897/4523] Built CircuitLowerBound.Tab.Spec (26s)
+Γ£ö [3898/4523] Built GeneralPieces.Num.Asymptotic (30s)
+Γ£ö [3899/4524] Built StepMachines.Math.CodeMore (25s)
+Γ£ö [3900/4524] Built ClauseBound.Rec.Blocks (36s)
+Γ£ö [3901/4524] Built ClauseBound.Rec.Number (36s)
+Γ£ö [3902/4524] Built CircuitLowerBound.Small (35s)
+Γ£ö [3903/4528] Built CircuitLowerBound.Main (36s)
+Γ£ö [3904/4528] Built ClauseBound.Boson.WickPlus (37s)
+Γ£ö [3905/4529] Built FixedWidthVariableBoundStatement (29s)
+Γ£ö [3906/4530] Built FreeCode.Order (34s)
+Γ£ö [3907/4533] Built FreeCode.Random (35s)
+Γ£ö [3908/4535] Built Groundwork.Grid.Defs (30s)
+Γ£ö [3909/4535] Built ToTuring.Enc (28s)
+Γ£ö [3910/4535] Built ClauseBound.Boson.Defs2 (37s)
+Γ£ö [3911/4535] Built StepMachines.Prog.Walk (29s)
+Γ£ö [3912/4535] Built Eight.Cor.Width (45s)
+Γ£ö [3913/4535] Built StepMachines.Prog.Comb (28s)
+Γ£ö [3914/4535] Built StepMachines.Prog.Range (30s)
+Γ£ö [3915/4537] Built StepMachines.Math.CodeSeq (27s)
+Γ£ö [3916/4539] Built ClauseBound.ParityChecks.Dummy (26s)
+Γ£ö [3923/4550] Built CircuitLowerBound.Tab.Glue (36s)
+Γ£ö [3925/4551] Built ClauseBound.ParityChecks.Approx (39s)
+Γ£ö [3926/4560] Built ClauseBound.ParityChecks.Congr (40s)
+Γ£ö [3934/4561] Built CircuitLowerBound.Tab.Frame (38s)
+Γ£ö [3935/4561] Built ClauseBound.Group.Sample (43s)
+Γ£ö [3936/4564] Built ClauseBound.ParityChecks.StepOne (27s)
+Γ£ö [3937/4565] Built CircuitLowerBound.Tab.Pack (40s)
+Γ£ö [3938/4565] Built ClauseBound.ParityChecks.Martingale (27s)
+Γ£ö [3939/4568] Built UniformInKStatement (30s)
+Γ£ö [3940/4592] Built ClauseBound.ParityChecks.Structure (27s)
+Γ£ö [3944/4638] Built ClauseBound.Rec.CountRow (41s)
+Γ£ö [3945/4638] Built ClauseBound.ParityChecks.Start (33s)
+Γ£ö [3946/4638] Built ToTuring.PolyT (29s)
+Γ£ö [3947/4638] Built ToTuring.EncLemmas (32s)
+Γ£ö [3948/4638] Built Groundwork.Grid.Grid (33s)
+Γ£ö [3949/4638] Built StepMachines.Prog.Brute (29s)
+Γ£ö [3950/4638] Built ClauseBound.Boson.Size (38s)
+Γ£ö [3951/4638] Built ClauseBound.Boson.Dual (37s)
+Γ£ö [3952/4638] Built GeneralPieces.Ring.Defs (34s)
+Γ£ö [3953/4638] Built GeneralPieces.Series.Rings (27s)
+Γ£ö [3954/4638] Built GeneralPieces.GenF.Hahn (27s)
+Γ£ö [3955/4640] Built GeneralPieces.GenF.Exp (29s)
+Γ£ö [3956/4640] Built VariableBound.StepParity (28s)
+Γ£ö [3957/4641] Built ClauseBound.Part.Upper (42s)
+Γ£ö [3958/4641] Built MainTheoremFormsStatement (34s)
+Γ£ö [3959/4641] Built CircuitLowerBound.Tab.Sound (38s)
+Γ£ö [3960/4641] Built CircuitLowerBound.Tab.Table (40s)
+Γ£ö [3961/4641] Built VariableBound.Family.Pairwise (30s)
+Γ£ö [3962/4641] Built ClauseBound.ParityChecks.Num (43s)
+Γ£ö [3963/4644] Built ClauseBound.Group.Grouping (41s)
+Γ£ö [3964/4645] Built VariableBound.Family.SmallBias (31s)
+Γ£ö [3965/4645] Built Exits.Defs (31s)
+Γ£ö [3966/4645] Built CircuitLowerBound.InterfacesPolyT (32s)
+Γ£ö [3967/4646] Built VariableBound.Params.Defs (30s)
+Γ£ö [3968/4646] Built ClauseBound.ParityChecks.ChoiceByPotential (36s)
+Γ£ö [3969/4646] Built QueryMachines.Kernel (29s)
+Γ£ö [3970/4646] Built VariableBound.Field.Defs (30s)
+Γ£ö [3971/4646] Built ToTuring.Closure.Basic (29s)
+Γ£ö [3972/4646] Built ToTuring.Machine.Host (31s)
+Γ£ö [3973/4648] Built PaddedDescent.F.LenList (29s)
+Γ£ö [3974/4648] Built Groundwork.Grid.RowNet (31s)
+Γ£ö [3975/4649] Built StepMachines.Prog.Spec (28s)
+Γ£ö [3976/4649] Built ClauseBound.Part.Lower (72s)
+Γ£ö [3977/4649] Built GeneralPieces.GenF.Taylor (32s)
+Γ£ö [3978/4649] Built ClauseBound.Boson.KF (37s)
+Γ£ö [3979/4649] Built Wrap.Defs (33s)
+Γ£ö [3980/4649] Built ClauseBound.Boson.Text (39s)
+Γ£ö [3981/4649] Built ClauseBound.Boson.HalfSum (38s)
+Γ£ö [3982/4649] Built VariableBound.Paper.Arith (36s)
+Γ£ö [3983/4649] Built GeneralPieces.Series.Expansion (39s)
+Γ£ö [3984/4649] Built VariableBound.Family.Main (33s)
+Γ£ö [3985/4649] Built CircuitLowerBound.Tab.Complete (38s)
+Γ£ö [3986/4649] Built Exits.Tested (36s)
+Γ£ö [3987/4651] Built GeneralPieces.Series.Deriv (45s)
+Γ£ö [3988/4651] Built CircuitLowerBound.Circ.Norm (39s)
+Γ£ö [3989/4651] Built VariableBound.Params.Spec (34s)
+Γ£ö [3990/4652] Built VariableBound.Field.Alg (30s)
+Γ£ö [3991/4652] Built CircuitLowerBound.Oracle.Machine (42s)
+Γ£ö [3992/4652] Built VariableBound.Field.Transfer (32s)
+Γ£ö [3993/4652] Built CircuitLowerBound.Circ.Blocks (42s)
+Γ£ö [3994/4652] Built QueryMachines.Runs (36s)
+Γ£ö [3995/4652] Built ClauseBound.ParityChecks.Run (53s)
+Γ£ö [3996/4652] Built ToTuring.Closure.Cases (30s)
+Γ£ö [3997/4652] Built PaddedDescent.Host (31s)
+Γ£ö [3998/4652] Built Groundwork.Grid.Expand (31s)
+Γ£ö [3999/4652] Built StepMachines.Prog.SideBasics (29s)
+Γ£ö [4000/4653] Built StepMachines.Prog.GridDefs (33s)
+Γ£ö [4001/4653] Built ToTuring.Machine.EndTM (36s)
+Γ£ö [4002/4654] Built StepMachines.Prog.NetProg (32s)
+Γ£ö [4003/4654] Built GeneralPieces.GenF.PDeriv (28s)
+Γ£ö [4004/4654] Built ClauseBound.ParityChecks.Binom (39s)
+Γ£ö [4005/4654] Built StepMachines.Prog.CountNet (35s)
+Γ£ö [4006/4654] Built StepMachines.Prog.BruteE (38s)
+Γ£ö [4007/4654] Built Wrap.Coding (30s)
+Γ£ö [4008/4654] Built ClauseBound.Part.Bounds (40s)
+Γ£ö [4009/4654] Built WidthThree.Rates (32s)
+Γ£ö [4010/4654] Built Wrap.Arith (35s)
+Γ£ö [4011/4656] Built Exits.Runs (33s)
+Γ£ö [4012/4656] Built VariableBound.StepChoice (31s)
+Γ£ö [4013/4656] Built GeneralPieces.Ring.Bridge (41s)
+Γ£ö [4014/4657] Built GeneralPieces.Series.OneLaurent (39s)
+Γ£ö [4015/4658] Built ClauseBound.Boson.Half (41s)
+Γ£ö [4016/4658] Built VariableBound.Field.Quot (32s)
+Γ£ö [4017/4658] Built VariableBound.Field.Ring (30s)
+Γ£ö [4018/4659] Built GeneralPieces.GenF.Defs (41s)
+Γ£ö [4019/4659] Built Tower.Kernel (29s)
+Γ£ö [4020/4659] Built ToTuring.Closure.Fold (31s)
+Γ£ö [4021/4662] Built Groundwork.Grid.Size (31s)
+Γ£ö [4022/4662] Built ClauseBound.Grid.Expand (30s)
+Γ£ö [4023/4663] Built CircuitLowerBound.Oracle.Runs (35s)
+Γ£ö [4024/4673] Built StepMachines.Prog.GridLoop (31s)
+Γ£ö [4025/4724] Built StepMachines.Math.Digits (31s)
+Γ£ö [4117/5008] Built StepMachines.Math.Sparse (30s)
+Γ£ö [4768/5667] Built Paper.SecNetworks_Model (29s)
+Γ£ö [6154/7029] Built GeneralPieces.GenF.Coeff (25s)
+Γ£ö [6374/7249] Built StepMachines.Prog.NetVal (31s)
+Γ£ö [7052/7931] Built PaddedDescent.F.MarkMath (27s)
+Γ£ö [7855/8741] Built StepMachines.Prog.NetRun (35s)
+Γ£ö [8869/9759] Built StepMachines.Prog.Count (31s)
+Γ£ö [8913/9768] Built VariableBound.Params.Ineq (38s)
+Γ£ö [8914/9768] Built VariableBound.Field.Search (29s)
+Γ£ö [8915/9768] Built Wrap.ArithRate (38s)
+Γ£ö [8916/9768] Built GeneralPieces.Ring.Basic (38s)
+Γ£ö [8917/9768] Built GeneralPieces.Series.ReadOff (39s)
+Γ£ö [8918/9768] Built ToTuring.Lib.Bool (31s)
+Γ£ö [8919/9768] Built ClauseBound.Grid.Size (31s)
+Γ£ö [8920/9768] Built ClauseBound.Boson.HalfList (37s)
+Γ£ö [8921/9768] Built StepMachines.Math.CutWord (30s)
+Γ£ö [8922/9768] Built ClauseBound.Boson.Final (39s)
+Γ£ö [8923/9768] Built GeneralPieces.GenF.Kappa (36s)
+Γ£ö [8924/9768] Built GeneralPieces.GenF.Borel (26s)
+Γ£ö [8925/9768] Built CircuitLowerBound.Oracle.Restart (36s)
+Γ£ö [8926/9768] Built GeneralPieces.GenF.Products (35s)
+Γ£ö [8927/9768] Built StepMachines.Prog.Sat (25s)
+Γ£ö [8928/9768] Built PaddedDescent.F.NSat (25s)
+Γ£ö [8929/9768] Built GeneralPieces.GenF.Bra (36s)
+Γ£ö [8930/9768] Built VariableBound.Field.Family (25s)
+Γ£ö [8931/9768] Built ToTuring.Lib.Table (25s)
+Γ£ö [8932/9768] Built ToTuring.Lib.List1 (26s)
+Γ£ö [8933/9768] Built StepMachines.Prog.CutProg (25s)
+Γ£ö [8934/9768] Built StepMachines.Math.SideCodes (26s)
+Γ£ö [8935/9768] Built GeneralPieces.Ring.OpFacts (34s)
+Γ£ö [8936/9768] Built GeneralPieces.Ring.Lex (33s)
+Γ£ö [8937/9768] Built GeneralPieces.Ring.LemmaQ (34s)
+Γ£ö [8938/9768] Built GeneralPieces.Series.Constant (32s)
+Γ£ö [8939/9768] Built CountKSat.Defs (24s)
+Γ£ö [8940/9768] Built MainResults (53s)
+Γ£ö [8942/9768] Built GeneralPieces.GenF.DDComm (31s)
+Γ£ö [8943/9768] Built GeneralPieces.GenF.YY (34s)
+Γ£ö [8944/9768] Built GeneralPieces.GenF.Assemble (37s)
+Γ£ö [8945/9768] Built WidthK.Top.Sat (37s)
+Γ£ö [8946/9768] Built Paper.SecCrossing_Crossing (24s)
+Γ£ö [8947/9768] Built ToTuring.Lib.List1b (25s)
+Γ£ö [8948/9768] Built StepMachines.Math.SideNet (25s)
+Γ£ö [8949/9768] Built GeneralPieces.Ring.Op (29s)
+Γ£ö [8950/9768] Built GeneralPieces.Series.LemmaQ (29s)
+Γ£ö [8951/9768] Built GeneralPieces.Ring.Pieces (30s)
+Γ£ö [8952/9768] Built GraphProblems.Defs (23s)
+Γ£ö [8953/9768] Built Paper.SecLevel_Grid (17s)
+Γ£ö [8954/9768] Built StepMachines.Math.SideX (17s)
+Γ£ö [8955/9768] Built GeneralPieces.GenF.Y2 (27s)
+Γ£ö [8956/9768] Built GeneralPieces.GenF.NormalL (59s)
+Γ£ö [8957/9768] Built GeneralPieces.GenF.Commute (59s)
+Γ£ö [8958/9768] Built ToTuring.Lib.Nat1 (23s)
+Γ£ö [8959/9768] Built GraphProblems.Interfaces (23s)
+ΓÜá [8960/9768] Built Challenge (42s)
+warning: Challenge.lean:12:8: declaration uses `sorry`
+warning: Challenge.lean:16:8: declaration uses `sorry`
+Γ£ö [8962/9768] Built StepMachines.Prog.Side (16s)
+Γ£ö [8963/9768] Built GeneralPieces.Ring.Dual (29s)
+Γ£ö [8964/9768] Built GeneralPieces.Half.List (29s)
+Γ£ö [8965/9768] Built GeneralPieces.Ring.Sizes (29s)
+Γ£ö [8966/9768] Built ToTuring.Lib.Nat1b (17s)
+Γ£ö [8967/9768] Built GraphProblems.Blocks (16s)
+Γ£ö [8968/9768] Built GraphProblems.Read (17s)
+Γ£ö [8969/9768] Built StepMachines.Prog.SidePresents (16s)
+Γ£ö [8970/9768] Built CountedToPadded.Compare (18s)
+Γ£ö [8971/9768] Built ToTuring.Lib.Nat2 (18s)
+Γ£ö [8972/9768] Built ToTuring.Lib.List2 (18s)
+Γ£ö [8973/9768] Built GeneralPieces.GenF.Normal (43s)
+Γ£ö [8974/9768] Built GeneralPieces.GenF.Y (43s)
+Γ£ö [8975/9768] Built GeneralPieces.Ring.Bits (27s)
+Γ£ö [8976/9768] Built GraphProblems.Color (16s)
+Γ£ö [8977/9768] Built GraphProblems.Sets (16s)
+Γ£ö [8978/9768] Built ToTuring.Lib.Unary (15s)
+Γ£ö [8979/9768] Built ToTuring.Lib.List3 (17s)
+Γ£ö [8980/9768] Built Wrap.CodingExists (18s)
+Γ£ö [8981/9768] Built PaddedDescent.Pad (21s)
+Γ£ö [8982/9768] Built ToTuring.Lib.Int (21s)
+Γ£ö [8983/9768] Built GeneralPieces.GenF.YMain (19s)
+Γ£ö [8984/9768] Built GeneralPieces.Ring.ThmHalfPieces (22s)
+Γ£ö [8985/9768] Built ToTuring.Poly.Spec (16s)
+Γ£ö [8986/9768] Built PaddedDescent.F.Fuel (16s)
+Γ£ö [8987/9768] Built ToTuring.Poly.IsPoly (17s)
+Γ£ö [8988/9768] Built PaddedDescent.PadRate (17s)
+Γ£ö [8989/9768] Built ToTuring.Poly.Sparsify (22s)
+Γ£ö [8990/9768] Built GeneralPieces.GenF.Main (19s)
+Γ£ö [8991/9768] Built ToTuring.Poly.Digits (34s)
+Γ£ö [8992/9768] Built ToTuring.Poly.Words (34s)
+Γ£ö [8993/9768] Built VariableBound.Search.Defs (24s)
+Γ£ö [8994/9768] Built PaddedDescent.F.Data (24s)
+Γ£ö [8995/9768] Built ToTuring.Poly.Walk (24s)
+Γ£ö [8996/9768] Built SparsifyWidthK.Interfaces (24s)
+Γ£ö [8997/9768] Built ClauseBound.Inst.HalfPart (31s)
+Γ£ö [8998/9768] Built CircuitLowerBound.Cert.Sched (31s)
+Γ£ö [8999/9768] Built CircuitLowerBound.Circ.Form (60s)
+Γ£ö [9000/9768] Built ToTuring.Poly.NetFun (51s)
+Γ£ö [9001/9768] Built PaddedDescent.F.MarkNet (22s)
+Γ£ö [9002/9768] Built VariableBound.Search.Correct (24s)
+Γ£ö [9003/9768] Built CountKSat.Interfaces (26s)
+Γ£ö [9004/9768] Built SparsifyWidthK.ProgMain (30s)
+Γ£ö [9005/9768] Built SparsifyWidthK.Poly.Sparsify (30s)
+Γ£ö [9006/9768] Built SparsifyWidthK.Step (30s)
+Γ£ö [9007/9768] Built SparsifyWidthK.SetAlg (30s)
+Γ£ö [9008/9768] Built SparsifyWidthK.Refine (34s)
+Γ£ö [9009/9768] Built SparsifyWidthK.Thresholds (34s)
+Γ£ö [9010/9768] Built PaddedDescent.F.Prog (19s)
+Γ£ö [9011/9768] Built CircuitLowerBound.Cert.TabF (26s)
+Γ£ö [9012/9768] Built CountKSat.Value (20s)
+Γ£ö [9013/9768] Built UniformInK.Spars.Defs (18s)
+Γ£ö [9014/9768] Built CountKSat.Top.Count (23s)
+Γ£ö [9015/9768] Built CountKSat.Walk (23s)
+Γ£ö [9016/9768] Built CountKSat.Host (23s)
+Γ£ö [9017/9768] Built CountKSat.StepCount (22s)
+Γ£ö [9018/9768] Built ToTuring.Poly.Decode (71s)
+Γ£ö [9019/9768] Built CountKSat.ProgC (24s)
+Γ£ö [9020/9768] Built GraphProblems.DomTree (24s)
+Γ£ö [9021/9768] Built PaddedDescent.Choice (25s)
+Γ£ö [9022/9768] Built ToTuring.Poly.Basic (90s)
+Γ£ö [9023/9768] Built ToTuring.Poly.Range (90s)
+Γ£ö [9024/9768] Built ToTuring.Poly.Count (90s)
+Γ£ö [9025/9768] Built PaddedDescent.F.Interfaces (27s)
+Γ£ö [9026/9768] Built PaddedDescent.F.Price (27s)
+Γ£ö [9027/9768] Built PaddedDescent.F.ArithCol (27s)
+Γ£ö [9028/9768] Built PaddedDescent.F.ArithTop (27s)
+Γ£ö [9029/9768] Built PaddedDescent.F.ArithLevel (27s)
+Γ£ö [9030/9768] Built ClauseBound.Alg.Data (24s)
+Γ£ö [9031/9768] Built UniformInK.Spars.Thresholds (26s)
+Γ£ö [9032/9768] Built UniformInK.Spars.Bound (26s)
+Γ£ö [9033/9768] Built UniformInK.Spars.Step (26s)
+Γ£ö [9034/9768] Built UniformInK.Spars.Iface (29s)
+Γ£ö [9035/9768] Built UniformInK.Cert.Sparsify (29s)
+Γ£ö [9036/9768] Built Wrap.Sim (25s)
+Γ£ö [9037/9768] Built GraphProblems.Host (27s)
+Γ£ö [9038/9768] Built PaddedDescent.BrutePad (25s)
+Γ£ö [9039/9768] Built Wrap.FrontEnd (28s)
+Γ£ö [9040/9768] Built PaddedDescent.Threshold (27s)
+Γ£ö [9041/9768] Built Exits.Poly (28s)
+Γ£ö [9042/9768] Built PaddedDescent.F.ArithWalk (28s)
+Γ£ö [9043/9768] Built ToTuring.Poly.Brute (29s)
+Γ£ö [9044/9768] Built ToTuring.Poly.Comb (29s)
+Γ£ö [9045/9768] Built PaddedDescent.F.MarkSum (30s)
+Γ£ö [9046/9768] Built PaddedDescent.F.Eval (30s)
+Γ£ö [9047/9768] Built PaddedDescent.Col.Good (31s)
+Γ£ö [9048/9768] Built PaddedDescent.F.MarkVal (33s)
+Γ£ö [9049/9768] Built PaddedDescent.F.MarkSums (27s)
+Γ£ö [9050/9768] Built PaddedDescent.F.MarkCode (27s)
+Γ£ö [9051/9768] Built PaddedDescent.F.MarkDeg (28s)
+Γ£ö [9052/9768] Built PaddedDescent.F.Descend (28s)
+Γ£ö [9053/9768] Built PaddedDescent.F.Top (28s)
+Γ£ö [9054/9768] Built PaddedDescent.F.MarkPi (28s)
+Γ£ö [9055/9768] Built WidthK.Poly.Decode (54s)
+Γ£ö [9056/9768] Built PaddedDescent.F.Table (28s)
+Γ£ö [9057/9768] Built PaddedDescent.F.MarkProf (29s)
+Γ£ö [9058/9768] Built PaddedDescent.F.ArithInv (29s)
+Γ£ö [9059/9768] Built Eight.SecCrossing_PolyDefs (26s)
+Γ£ö [9060/9768] Built UniformInK.Spars.Main (25s)
+Γ£ö [9061/9768] Built PaddedDescent.F.FuelCert (98s)
+Γ£ö [9062/9768] Built ClauseBound.Alg.Prog (27s)
+Γ£ö [9063/9768] Built TwoMachines.Defs (26s)
+Γ£ö [9064/9768] Built PaddedDescent.Reduce (27s)
+Γ£ö [9065/9768] Built Paper.SecNetworks_Networks (26s)
+Γ£ö [9066/9768] Built ToTuring.Poly.Sat (26s)
+Γ£ö [9067/9768] Built PaddedDescent.F.ArithStack (27s)
+Γ£ö [9068/9768] Built ToTuring.Poly.Grid (23s)
+Γ£ö [9069/9768] Built PaddedDescent.F.MarkSize (24s)
+Γ£ö [9070/9768] Built PaddedDescent.F.MarkLayers (25s)
+Γ£ö [9071/9768] Built CountKSat.InOut (18s)
+Γ£ö [9072/9768] Built PaddedDescent.F.RebalF (19s)
+Γ£ö [9073/9768] Built ToTuring.Poly.Cut (30s)
+Γ£ö [9074/9768] Built PaddedDescent.F.ArithGlob (24s)
+Γ£ö [9075/9768] Built PaddedDescent.F.ArithFits (24s)
+Γ£ö [9076/9768] Built Eight.SecCrossing_FactDefs (31s)
+Γ£ö [9077/9768] Built Eight.SecCrossing_MulOut (32s)
+Γ£ö [9078/9768] Built PaddedDescent.F.CertGrid (41s)
+Γ£ö [9079/9768] Built SingleBitPieces.SecCrossing_PolyA (42s)
+Γ£ö [9080/9768] Built ClauseBound.Alg.CertCount (44s)
+Γ£ö [9081/9768] Built SingleBitPieces.SecNetworks_LemGrouping (39s)
+Γ£ö [9082/9768] Built ClauseBound.Alg.Interfaces (42s)
+Γ£ö [9083/9768] Built CountKSatRate.Defs (38s)
+Γ£ö [9084/9768] Built Eight.SecNetworks_Defs (40s)
+Γ£ö [9085/9768] Built GeneralPieces.Num.Between (49s)
+Γ£ö [9086/9768] Built TwoMachines.Main (44s)
+Γ£ö [9087/9768] Built CountKSat.Poly (33s)
+Γ£ö [9088/9768] Built ClauseBound.Inst.CertHalfPart (54s)
+Γ£ö [9089/9768] Built PaddedDescent.F.ArithMark (30s)
+Γ£ö [9090/9768] Built PaddedDescent.F.ArithSched (31s)
+Γ£ö [9091/9768] Built VariableBound.Search.Cert (69s)
+Γ£ö [9092/9768] Built CircuitLowerBound.Alg.Parse (68s)
+Γ£ö [9093/9768] Built CircuitLowerBound.ENP.Round (54s)
+Γ£ö [9094/9768] Built Eight.Cor.WidthProg (32s)
+Γ£ö [9095/9768] Built PaddedDescent.F.RebalG (29s)
+Γ£ö [9096/9768] Built Eight.SecCrossing_Chunk (33s)
+Γ£ö [9097/9768] Built VariableBound.Printed.ThmVariablesADefs (32s)
+Γ£ö [9098/9768] Built ClauseBound.Alg.NeedC (34s)
+Γ£ö [9099/9768] Built ClauseBound.Alg.Need (33s)
+Γ£ö [9100/9768] Built PaddedDescent.F.ArithTopInv (42s)
+Γ£ö [9101/9768] Built ClauseBound.Alg.Descend (35s)
+Γ£ö [9102/9768] Built ClauseBound.Alg.Enum (34s)
+Γ£ö [9103/9768] Built Eight.SecCrossing_Cert (41s)
+Γ£ö [9104/9768] Built CountKSatRate.Interfaces (33s)
+Γ£ö [9105/9768] Built ClauseBound.Alg.GridNet (38s)
+Γ£ö [9106/9768] Built Eight.SecNetworks_Grouping (42s)
+Γ£ö [9107/9768] Built Eight.SecNetworks_Clique (41s)
+Γ£ö [9108/9768] Built ToTuring.Poly.GridSide (71s)
+Γ£ö [9109/9768] Built PaddedDescent.F.SideF (35s)
+Γ£ö [9110/9768] Built ClauseBound.Alg.Level (38s)
+Γ£ö [9111/9768] Built Eight.SecNetworks_LemGrouping (40s)
+Γ£ö [9112/9768] Built ClauseBound.Alg.CertGridG (56s)
+Γ£ö [9113/9768] Built ClauseBound.Inst.RecArith (130s)
+Γ£ö [9114/9768] Built PaddedDescent.F.ArithA (36s)
+Γ£ö [9115/9768] Built Eight.SecCrossing_Fact (43s)
+Γ£ö [9116/9768] Built ClauseBound.Alg.CertLevel (68s)
+Γ£ö [9117/9768] Built CountKSatRate.Stack (35s)
+Γ£ö [9118/9768] Built ClauseBound.Alg.Top (36s)
+Γ£ö [9119/9768] Built CountKSatRate.Pad (36s)
+Γ£ö [9120/9768] Built CountKSatRate.Walk (33s)
+Γ£ö [9121/9768] Built GraphProblems.Cert (60s)
+Γ£ö [9122/9768] Built CountKSatRate.Leaf (30s)
+Γ£ö [9123/9768] Built CountKSatRate.Tree (32s)
+Γ£ö [9124/9768] Built CountKSatRate.Brute (31s)
+Γ£ö [9125/9768] Built Eight.SecLevel_GridDefs (28s)
+Γ£ö [9126/9768] Built GraphProblems.Engine (27s)
+Γ£ö [9127/9768] Built Paper.SecLevel_Recursion (27s)
+Γ£ö [9128/9768] Built WidthK.Top.Poly (25s)
+Γ£ö [9129/9768] Built ClauseBound.Alg.GridPresents (29s)
+Γ£ö [9130/9768] Built PaddedDescent.F.CertMark (162s)
+Γ£ö [9131/9768] Built PaddedDescent.F.Expand (27s)
+Γ£ö [9132/9768] Built QueryMachines.CombDefs (25s)
+Γ£ö [9133/9768] Built Eight.SecCrossing_LemPieces (24s)
+Γ£ö [9134/9768] Built Eight.SecNetworks_Tables (28s)
+Γ£ö [9135/9768] Built ClauseBound.Inst.HalfTab (30s)
+Γ£ö [9136/9768] Built ClauseBound.ParityChecks.CertLib (30s)
+Γ£ö [9137/9768] Built ClauseBound.Alg.TopArith (35s)
+Γ£ö [9138/9768] Built VariableBound.Paper.Rename.Defs (34s)
+Γ£ö [9139/9768] Built ClauseBound.Alg.TopNet (37s)
+Γ£ö [9140/9768] Built ClauseBound.Gen.Defs (37s)
+Γ£ö [9141/9768] Built CountKSatRate.Top (34s)
+Γ£ö [9142/9768] Built ClauseBound.Alg.End (43s)
+Γ£ö [9143/9768] Built ClauseBound.Alg.TopVal (33s)
+Γ£ö [9144/9768] Built CircuitLowerBound.ENP.Restart (42s)
+Γ£ö [9145/9768] Built GraphProblems.SetTM (44s)
+Γ£ö [9146/9768] Built Eight.SecLevel_EStar (30s)
+Γ£ö [9147/9768] Built Paper.SecProof_Proof (29s)
+Γ£ö [9148/9768] Built GraphProblems.Sized (35s)
+Γ£ö [9149/9768] Built ClauseBound.Alg.Grid (30s)
+Γ£ö [9150/9768] Built CircuitLowerBound.Alg.Machine (41s)
+Γ£ö [9151/9768] Built QueryMachines.Comb (28s)
+Γ£ö [9152/9768] Built PaddedDescent.F.CertSide (88s)
+Γ£ö [9153/9768] Built QueryMachines.CombRunsStatement (28s)
+Γ£ö [9154/9768] Built ExplicitCost.Mirror (34s)
+Γ£ö [9155/9768] Built ClauseBound.Alg.Decode (72s)
+Γ£ö [9156/9768] Built ClauseBound.Inst.Half (39s)
+Γ£ö [9157/9768] Built ClauseBound.Inst.HalfTabSpec (39s)
+Γ£ö [9158/9768] Built ClauseBound.Alg.CertTopNet (29s)
+Γ£ö [9159/9768] Built VariableBound.Net.StepCost (29s)
+Γ£ö [9160/9768] Built ClauseBound.TopN.Defs (30s)
+Γ£ö [9161/9768] Built VariableBound.Paper.Rename.Math (32s)
+Γ£ö [9162/9768] Built GeneralPieces.Num.PartAUse (35s)
+Γ£ö [9163/9768] Built PaddedDescent.F.CertSparsify (242s)
+Γ£ö [9164/9768] Built PaddedDescent.F.CertNet (242s)
+Γ£ö [9165/9768] Built VariableBound.Params.Cert (42s)
+Γ£ö [9166/9768] Built ClauseBound.Alg.CertTop (100s)
+Γ£ö [9167/9768] Built ClauseBound.Inst.HalfEnd (31s)
+Γ£ö [9168/9768] Built ClauseBound.Gen.Seq (30s)
+Γ£ö [9169/9768] Built Eight.App_Rate (36s)
+Γ£ö [9170/9768] Built VariableBound.Field.Cert (58s)
+Γ£ö [9171/9768] Built ClauseBound.Gen.RateAux (35s)
+Γ£ö [9172/9768] Built ClauseBound.Gen.Chain (32s)
+Γ£ö [9173/9768] Built ClauseBound.ParityChecks.CertNum (61s)
+Γ£ö [9174/9768] Built ClauseBound.Inst.CertHalfTab (65s)
+Γ£ö [9175/9768] Built GeneralPieces.Defs (31s)
+Γ£ö [9176/9768] Built Eight.SecProof_NetworkDefs (30s)
+Γ£ö [9177/9768] Built AppRunningTimeStatement (33s)
+Γ£ö [9178/9768] Built Paper.SecPseudocode_Algorithm (29s)
+Γ£ö [9179/9768] Built ClauseBound.Gen.End (38s)
+Γ£ö [9180/9768] Built SingleBitPieces.SecProof_Cost (36s)
+Γ£ö [9181/9768] Built GraphProblems.ColorTM (34s)
+Γ£ö [9182/9768] Built SingleBitPieces.Level.Pieces (35s)
+Γ£ö [9183/9768] Built SingleBitPieces.Level.Presents (37s)
+Γ£ö [9184/9768] Built CircuitLowerBound.Circ.Clause (251s)
+Γ£ö [9185/9768] Built Tower.Defs (28s)
+Γ£ö [9186/9768] Built SingleBitPieces.Level.Arith (35s)
+Γ£ö [9187/9768] Built PrintedStatement (27s)
+Γ£ö [9188/9768] Built ClauseBound.Gen.Pick (49s)
+Γ£ö [9189/9768] Built QueryMachines.Poly (37s)
+Γ£ö [9190/9768] Built QueryMachines.CombRuns (34s)
+Γ£ö [9191/9768] Built VariableBound.Paper.Rename.Cert (34s)
+Γ£ö [9192/9768] Built UniformInK.Tree.Defs (28s)
+Γ£ö [9193/9768] Built CircuitLowerBound.Alg.Time (48s)
+Γ£ö [9194/9768] Built ClauseBound.Inst.CertHalfSmall (35s)
+Γ£ö [9195/9768] Built ClauseBound.Inst.HalfIfc (35s)
+Γ£ö [9196/9768] Built ClauseBound.TopN.Walk (29s)
+Γ£ö [9197/9768] Built ClauseBound.TopN.End (31s)
+Γ£ö [9198/9768] Built ClauseBound.Inst.HalfTabBot (33s)
+Γ£ö [9199/9768] Built ClauseBound.Inst.HalfTabKF (35s)
+Γ£ö [9200/9768] Built ClauseBound.TopN.EvalW (29s)
+Γ£ö [9201/9768] Built VariableBound.Paper.Rename.Code (29s)
+Γ£ö [9202/9768] Built ClauseBound.TopN.Budget (32s)
+Γ£ö [9203/9768] Built PaddedDescent.F.CertTop (28s)
+Γ£ö [9204/9768] Built ClauseBound.Gen.Rate (33s)
+Γ£ö [9205/9768] Built GeneralPieces.Rec.Descend (31s)
+Γ£ö [9206/9768] Built PaddedDescent.Col.CertG (38s)
+Γ£ö [9207/9768] Built VariableBound.Field.Main (37s)
+Γ£ö [9208/9768] Built GeneralPieces.Group.CaseI (33s)
+Γ£ö [9209/9768] Built Occ.Defs (30s)
+Γ£ö [9210/9768] Built ClausesOccurStatement (30s)
+Γ£ö [9211/9768] Built MinOfBounds.Defs (31s)
+Γ£ö [9212/9768] Built GeneralPieces.DefGenPieces.Progs (31s)
+Γ£ö [9213/9768] Built Eight.Level.Defs (29s)
+Γ£ö [9214/9768] Built GeneralPieces.Group.CaseII (40s)
+Γ£ö [9215/9768] Built SingleBitPieces.SecPseudocode_Levels (34s)
+Γ£ö [9216/9768] Built Tower.Cost (31s)
+Γ£ö [9217/9768] Built Tower.Toy.Defs (33s)
+Γ£ö [9218/9768] Built Tower.Chain (30s)
+Γ£ö [9219/9768] Built Tower.Runs (33s)
+Γ£ö [9220/9768] Built Eight.SecProof_Network (39s)
+Γ£ö [9221/9768] Built ClauseBound.Alg.CertEnum (61s)
+Γ£ö [9222/9768] Built Eight.SecLevel_Grid (39s)
+Γ£ö [9223/9768] Built CliqueLevelsStatement (27s)
+Γ£ö [9224/9768] Built GeneralPieces.Num.TopDisplay (63s)
+Γ£ö [9225/9768] Built Tower.Poly (28s)
+Γ£ö [9226/9768] Built GeneralPieces.Tied.Defs (29s)
+Γ£ö [9227/9768] Built SparsificationLemma.Defs (30s)
+Γ£ö [9228/9768] Built UniformInK.Tree.Stack (28s)
+Γ£ö [9229/9768] Built CircuitLowerBound.Closed (27s)
+Γ£ö [9230/9768] Built UniformInK.Tree.Tree (29s)
+Γ£ö [9231/9768] Built ClauseBound.Inst.HalfPar (34s)
+Γ£ö [9232/9768] Built ClauseBound.ParityChecks.NetDefs (28s)
+Γ£ö [9233/9768] Built ClauseBound.Inst.CertHalf (38s)
+Γ£ö [9234/9768] Built GeneralPieces.Half.Consts (38s)
+Γ£ö [9235/9768] Built ClauseBound.Inst.HalfVal (34s)
+Γ£ö [9236/9768] Built ClauseBound.Inst.HalfLabs (34s)
+Γ£ö [9237/9768] Built ClauseBound.TopN.Arith (30s)
+Γ£ö [9238/9768] Built ClauseBound.Inst.HalfSpec (34s)
+Γ£ö [9239/9768] Built ClauseBound.Inst.HalfEnc (35s)
+Γ£ö [9240/9768] Built VariableBound.Paper.Rename.Compact (32s)
+Γ£ö [9241/9768] Built Occ.Main (28s)
+Γ£ö [9242/9768] Built PaddedDescent.F.CertEval (32s)
+Γ£ö [9243/9768] Built ClauseBound.Inst.HalfFact (40s)
+Γ£ö [9244/9768] Built VariablesFixedWidthStatement (29s)
+Γ£ö [9245/9768] Built GeneralPieces.Rec.Chain (33s)
+Γ£ö [9246/9768] Built OccurM.Arith (32s)
+Γ£ö [9247/9768] Built MinOfBounds.Arith (32s)
+Γ£ö [9248/9768] Built Eight.Cor.Defs (29s)
+Γ£ö [9249/9768] Built ThreeSatOnTree.Defs (29s)
+Γ£ö [9250/9768] Built Eight.ViaGrouping.Defs (31s)
+Γ£ö [9251/9768] Built Eight.Level.Cert (28s)
+Γ£ö [9252/9768] Built GeneralPieces.Trim.Prog (28s)
+Γ£ö [9253/9768] Built Eight.Level.Presents (32s)
+Γ£ö [9254/9768] Built Tower.Toy.Spec (27s)
+Γ£ö [9255/9768] Built Eight.Level.Pieces (32s)
+Γ£ö [9256/9768] Built Tower.TowerRuns (28s)
+Γ£ö [9257/9768] Built CountedToPadded.Defs (27s)
+Γ£ö [9258/9768] Built CountedToPadded.GenLevelsDefs (27s)
+Γ£ö [9259/9768] Built Tower.PolyTower (27s)
+Γ£ö [9260/9768] Built Eight.Level.Arith (43s)
+Γ£ö [9261/9768] Built GeneralPieces.Group.Lemma (37s)
+Γ£ö [9262/9768] Built PiecesFromEightSquaresStatement (28s)
+Γ£ö [9263/9768] Built Eight.SecLevel_GridWords (34s)
+Γ£ö [9264/9768] Built GeneralPieces.Tied.BoundDefs (27s)
+Γ£ö [9265/9768] Built Eight.SecPseudocode_Levels (38s)
+Γ£ö [9266/9768] Built GeneralPieces.Top.EndM (32s)
+Γ£ö [9267/9768] Built SparsificationLemma.Len (28s)
+Γ£ö [9268/9768] Built SparsificationLemma.Shrink (27s)
+Γ£ö [9269/9768] Built SparsificationLemma.Bound (27s)
+Γ£ö [9270/9768] Built SparsificationLemma.One (27s)
+Γ£ö [9271/9768] Built SparsificationLemma.Side (24s)
+Γ£ö [9272/9768] Built SparsificationLemma.Cal.Defs (24s)
+Γ£ö [9273/9768] Built ClauseBound.ParityChecks.BridgeInc (25s)
+Γ£ö [9274/9768] Built CircuitLowerBound.Inf (27s)
+Γ£ö [9275/9768] Built ClauseBound.TopN.Gen (25s)
+Γ£ö [9276/9768] Built VariableBound.Net.Defs (31s)
+Γ£ö [9277/9768] Built ClauseBound.ParityChecks.ProgDefs (30s)
+Γ£ö [9278/9768] Built ClauseBound.TopN.ArithR (29s)
+Γ£ö [9279/9768] Built VariableBound.Printed.VariablesA.Level (28s)
+Γ£ö [9280/9768] Built MinOfBounds.Rename (33s)
+Γ£ö [9281/9768] Built PaddedDescent.F.CertA (35s)
+Γ£ö [9282/9768] Built GeneralPieces.Half.Order (40s)
+Γ£ö [9283/9768] Built ClauseBound.Inst.HalfPad (41s)
+Γ£ö [9284/9768] Built Variance.Defs (38s)
+Γ£ö [9285/9768] Built CountedRecursion.PartAPrinted (41s)
+Γ£ö [9286/9768] Built Eight.ViaGrouping.SatPsiDefs (34s)
+Γ£ö [9287/9768] Built Eight.ViaGrouping.Search (42s)
+Γ£ö [9288/9768] Built OccurM.ArithBack (45s)
+Γ£ö [9289/9768] Built Eight.ViaGrouping.GridPsiDefs (33s)
+Γ£ö [9290/9768] Built Eight.ViaGrouping.Bridge (46s)
+Γ£ö [9291/9768] Built Eight.ViaGrouping.LevelDefs (32s)
+Γ£ö [9292/9768] Built GeneralPieces.Trim.Cert (32s)
+Γ£ö [9293/9768] Built Eight.ViaGrouping.Table (42s)
+Γ£ö [9294/9768] Built Tower.Toy.Meets (31s)
+Γ£ö [9295/9768] Built GeneralPieces.Rec.Rate (53s)
+Γ£ö [9296/9768] Built CountedToPadded.Pick (32s)
+Γ£ö [9297/9768] Built CountedToPadded.Tables (30s)
+Γ£ö [9298/9768] Built Eight.ViaGrouping.Keeps (59s)
+Γ£ö [9299/9768] Built CountedToPadded.Need (39s)
+Γ£ö [9300/9768] Built Eight.Level.Min (26s)
+Γ£ö [9301/9768] Built PiecesCountedStatement (29s)
+Γ£ö [9302/9768] Built OccurM.TiedDefs (27s)
+Γ£ö [9303/9768] Built CountedToPadded.GenLevels (41s)
+Γ£ö [9304/9768] Built Tower.Toy.Machines (37s)
+Γ£ö [9305/9768] Built Eight.Level.SecPseudocode (28s)
+Γ£ö [9306/9768] Built ThmCount.Defs (27s)
+Γ£ö [9307/9768] Built SparsificationLemma.Iface (28s)
+Γ£ö [9308/9768] Built GeneralPieces.Group.Calls (40s)
+Γ£ö [9309/9768] Built GeneralPieces.Top.CaseI (38s)
+Γ£ö [9310/9768] Built GeneralPieces.Rec.Level (38s)
+Γ£ö [9311/9768] Built SparsificationLemma.StepSparsifyDefs (29s)
+Γ£ö [9312/9768] Built SparsificationLemma.Cal.Beta (29s)
+Γ£ö [9313/9768] Built CountedToPadded.RunFor (60s)
+Γ£ö [9314/9768] Built ClauseBound.ParityChecks.Bridge (29s)
+Γ£ö [9315/9768] Built SparsificationLemma.Cal.Real (32s)
+Γ£ö [9316/9768] Built VariableBound.Net.Ev (29s)
+Γ£ö [9317/9768] Built VariableBound.Net.Total (27s)
+Γ£ö [9318/9768] Built VariableBound.Net.Fit (30s)
+Γ£ö [9319/9768] Built VariableBound.Net.Basic (33s)
+Γ£ö [9320/9768] Built VariableBound.Net.Rank (34s)
+Γ£ö [9321/9768] Built VariableBound.Count.Defs (34s)
+Γ£ö [9322/9768] Built ClauseBound.ParityChecks.Shape (41s)
+Γ£ö [9323/9768] Built ClauseBound.ParityChecks.RunF (42s)
+Γ£ö [9324/9768] Built ClauseBound.ParityChecks.Ev (43s)
+Γ£ö [9325/9768] Built PaddedDescent.Main (42s)
+Γ£ö [9326/9768] Built ClauseBound.ParityChecks.ArithAux (46s)
+Γ£ö [9327/9768] Built VariableBound.Printed.VariablesA.Arith (45s)
+Γ£ö [9328/9768] Built ClauseBound.ParityChecks.Sizes (48s)
+Γ£ö [9329/9768] Built CountKSatRate.Cert (43s)
+Γ£ö [9330/9768] Built ClauseBound.ParityChecks.TopDefs (48s)
+Γ£ö [9331/9768] Built ClauseBound.ParityChecks.CertPar (49s)
+Γ£ö [9332/9768] Built OccurM.AllOccur (35s)
+Γ£ö [9333/9768] Built Variance.Cov (43s)
+Γ£ö [9334/9768] Built Coding.Defs (38s)
+Γ£ö [9335/9768] Built GeneralPieces.Half.Size (49s)
+Γ£ö [9336/9768] Built ClauseBound.Inst.HalfAll (47s)
+Γ£ö [9337/9768] Built Eight.ViaGrouping.LevelCert (28s)
+Γ£ö [9338/9768] Built Eight.ViaGrouping.Main (48s)
+Γ£ö [9339/9768] Built Eight.ViaGrouping.SatPsi (35s)
+Γ£ö [9340/9768] Built Eight.ViaGrouping.AlgDefs (26s)
+Γ£ö [9341/9768] Built Eight.ViaGrouping.LevelNet (33s)
+Γ£ö [9342/9768] Built GeneralPieces.DefGenPieces.Conv (30s)
+Γ£ö [9343/9768] Built Eight.ViaGrouping.Display (30s)
+Γ£ö [9344/9768] Built GeneralPieces.Num.Remarks (33s)
+Γ£ö [9345/9768] Built GeneralPieces.Rec.Seq (34s)
+Γ£ö [9346/9768] Built OccurM.Prep (32s)
+Γ£ö [9347/9768] Built Eight.Level.End (32s)
+Γ£ö [9348/9768] Built CountedToPadded.Levels (35s)
+Γ£ö [9349/9768] Built SparsificationLemma.Gen (34s)
+Γ£ö [9350/9768] Built SparsificationLemma.Cal.Thr (33s)
+Γ£ö [9351/9768] Built PiecesCounted.PaddedData (38s)
+Γ£ö [9352/9768] Built ThmCount.FrontEnd (41s)
+Γ£ö [9353/9768] Built ThmCount.Rates (42s)
+Γ£ö [9354/9768] Built Eight.ViaGrouping.GridPsi (67s)
+Γ£ö [9355/9768] Built SparsificationLemma.Cal.Alpha (40s)
+Γ£ö [9356/9768] Built VariableBound.Net.Tuples (42s)
+Γ£ö [9357/9768] Built CountedToPadded.SolverPoly (60s)
+Γ£ö [9358/9768] Built VariableBound.Net.Val (46s)
+Γ£ö [9359/9768] Built VariableBound.Net.SizeB (42s)
+Γ£ö [9360/9768] Built VariableBound.Net.Tests (41s)
+Γ£ö [9361/9768] Built VariableBound.Net.Prof (42s)
+Γ£ö [9362/9768] Built GeneralPieces.Num.PartD (32s)
+Γ£ö [9363/9768] Built VariableBound.Net.CertRank (40s)
+Γ£ö [9364/9768] Built UniformInK.Cert.Walk (33s)
+Γ£ö [9365/9768] Built VariableBound.Printed.VariablesA.StepSparsify (37s)
+Γ£ö [9366/9768] Built VariableBound.Net.CertNet (146s)
+Γ£ö [9367/9768] Built ClauseBound.ParityChecks.Count (42s)
+Γ£ö [9368/9768] Built ClauseBound.TopN.Cert (37s)
+Γ£ö [9369/9768] Built VariableBound.Count.Correct (44s)
+Γ£ö [9370/9768] Built ClauseBound.ParityChecks.EndOL (43s)
+Γ£ö [9371/9768] Built ClauseBound.ParityChecks.TopOL (36s)
+Γ£ö [9372/9768] Built ClauseBound.ParityChecks.BudgetOL (43s)
+Γ£ö [9373/9768] Built Coding.Sets (29s)
+Γ£ö [9374/9768] Built VariableBound.Count.Cert (60s)
+Γ£ö [9375/9768] Built ClauseBound.ParityChecks.MasterOL (39s)
+Γ£ö [9376/9768] Built Variance.Var (31s)
+Γ£ö [9377/9768] Built Coding.Padding (29s)
+Γ£ö [9378/9768] Built ClauseBound.Both.Defs (36s)
+Γ£ö [9379/9768] Built VariableBound.Net.CertEv (36s)
+Γ£ö [9380/9768] Built Coding.OccLists (30s)
+Γ£ö [9381/9768] Built Coding.GridDefs (30s)
+Γ£ö [9382/9768] Built ClauseBound.ParityChecks.ArithOL (54s)
+Γ£ö [9383/9768] Built ThreeSatPrinted.Defs (28s)
+Γ£ö [9384/9768] Built Eight.ViaGrouping.LemGrouping (28s)
+Γ£ö [9385/9768] Built Eight.ViaGrouping.CorDefs2 (29s)
+Γ£ö [9386/9768] Built GeneralPieces.DefGenPieces.ToPure (28s)
+Γ£ö [9387/9768] Built GeneralPieces.Half.Spec (40s)
+Γ£ö [9388/9768] Built GeneralPieces.DefGenPieces.MayAssume (36s)
+Γ£ö [9389/9768] Built Value.Defs (30s)
+Γ£ö [9390/9768] Built OccurM.Top (27s)
+Γ£ö [9391/9768] Built GeneralPieces.Rec.Count (34s)
+Γ£ö [9392/9768] Built Eight.ViaGrouping.Level (47s)
+Γ£ö [9393/9768] Built Eight.SecProof_Proof (28s)
+Γ£ö [9394/9768] Built GeneralPieces.Rec.PartB (36s)
+Γ£ö [9395/9768] Built Eight.Cor.Graph (33s)
+Γ£ö [9396/9768] Built Eight.Cor.ENP (34s)
+Γ£ö [9397/9768] Built SparsificationLemma.Cal.Facts (30s)
+Γ£ö [9398/9768] Built SparsificationLemma.Nodes (30s)
+Γ£ö [9399/9768] Built Eight.Cor.NSETH (37s)
+Γ£ö [9400/9768] Built VariableBound.Net.SizeP (35s)
+Γ£ö [9401/9768] Built ClauseBound.ParityChecks.CertOL (34s)
+Γ£ö [9402/9768] Built Variance.Grouping (32s)
+Γ£ö [9403/9768] Built UniformInK.Top.Defs (33s)
+Γ£ö [9404/9768] Built VariableBound.Net.SizeU (45s)
+Γ£ö [9405/9768] Built ClauseBound.ParityChecks.CertTopOL (41s)
+Γ£ö [9406/9768] Built Coding.OccLinks (30s)
+Γ£ö [9407/9768] Built VariableBound.Printed.VariablesA.Setting (45s)
+Γ£ö [9408/9768] Built ClauseBound.Both.TimeM (37s)
+Γ£ö [9409/9768] Built ClauseBound.Both.End (34s)
+Γ£ö [9410/9768] Built Coding.Grid (30s)
+Γ£ö [9411/9768] Built SizeCircuit.Defs (30s)
+Γ£ö [9412/9768] Built SplitCount.Defs (31s)
+Γ£ö [9413/9768] Built SplitSat.Defs (30s)
+Γ£ö [9414/9768] Built Value.Words (30s)
+Γ£ö [9415/9768] Built OccurM.Wrapper (31s)
+Γ£ö [9416/9768] Built Eight.ViaGrouping.LevelEnd (30s)
+Γ£ö [9417/9768] Built Value.Sums (32s)
+Γ£ö [9418/9768] Built PiecesCounted.Basic (35s)
+Γ£ö [9419/9768] Built GeneralPieces.Half.Main (37s)
+Γ£ö [9420/9768] Built SparsificationLemma.Cal.Main (29s)
+Γ£ö [9421/9768] Built SparsificationLemma.Sketch (28s)
+Γ£ö [9422/9768] Built Eight.ViaGrouping.CorGraph (33s)
+Γ£ö [9423/9768] Built Eight.ViaGrouping.Count (36s)
+Γ£ö [9424/9768] Built Eight.ViaGrouping.CorNSETH (31s)
+Γ£ö [9425/9768] Built VariableBound.Net.SizeSmall (34s)
+Γ£ö [9426/9768] Built VariableBound.Top.Defs (33s)
+Γ£ö [9427/9768] Built SparsificationLemma.Geo.Defs (31s)
+Γ£ö [9428/9768] Built VariableBound.Paper.Forms (32s)
+Γ£ö [9429/9768] Built StepSparsify.Defs (35s)
+Γ£ö [9430/9768] Built UniformInK.Top.CorrectB (32s)
+Γ£ö [9431/9768] Built UniformInK.Top.ArithDefs (33s)
+Γ£ö [9432/9768] Built UniformInK.Cert.Both (35s)
+Γ£ö [9433/9768] Built UniformInK.Top.Correct (33s)
+Γ£ö [9434/9768] Built UniformInK.Top.Time (36s)
+Γ£ö [9435/9768] Built Coding.Occ (29s)
+Γ£ö [9436/9768] Built UniformInK.Top.FallBack (36s)
+Γ£ö [9437/9768] Built UniformInK.Cert.Top (36s)
+Γ£ö [9438/9768] Built GeneralPieces.ThmRunningTime (35s)
+Γ£ö [9439/9768] Built UniformInK.Top.Leaves (38s)
+Γ£ö [9440/9768] Built Complement.Defs (28s)
+Γ£ö [9441/9768] Built UniformInK.Top.End (33s)
+Γ£ö [9442/9768] Built ClauseBound.MainBoth (35s)
+Γ£ö [9443/9768] Built SizeCircuit.CircuitDefs (27s)
+Γ£ö [9444/9768] Built SizeCircuit.General (31s)
+Γ£ö [9445/9768] Built SplitCount.Tree (29s)
+Γ£ö [9446/9768] Built SizeCircuit.SizedCert (37s)
+Γ£ö [9447/9768] Built SplitCount.Width (29s)
+Γ£ö [9448/9768] Built SplitCount.Sizes (29s)
+Γ£ö [9449/9768] Built SplitCount.Disjoint (30s)
+Γ£ö [9450/9768] Built SplitCount.Host (32s)
+Γ£ö [9451/9768] Built SplitCount.Cert (28s)
+Γ£ö [9452/9768] Built PrintedOrder.Defs (28s)
+Γ£ö [9453/9768] Built FreeCode.Defs (28s)
+Γ£ö [9454/9768] Built SplitSat.Cert (28s)
+Γ£ö [9455/9768] Built SplitSat.Leaf (32s)
+Γ£ö [9456/9768] Built Value.Clique (29s)
+Γ£ö [9457/9768] Built Value.Blocks (29s)
+Γ£ö [9458/9768] Built SplitSat.Simulate (35s)
+Γ£ö [9459/9768] Built PiecesCounted.Oracle (31s)
+Γ£ö [9460/9768] Built SparsificationLemma.StepSparsify (29s)
+Γ£ö [9461/9768] Built PiecesCounted.Sizes (35s)
+Γ£ö [9462/9768] Built Eight.ViaGrouping.Alg (27s)
+Γ£ö [9463/9768] Built Eight.ViaGrouping.CorENP (32s)
+Γ£ö [9464/9768] Built VariableBound.Net.Main (32s)
+Γ£ö [9465/9768] Built SparsificationLemma.Mach.Defs (32s)
+Γ£ö [9466/9768] Built VariableBound.Top.CorrectB (34s)
+Γ£ö [9467/9768] Built StepSparsify.Walk (33s)
+Γ£ö [9468/9768] Built StepSparsify.CertWalk (35s)
+Γ£ö [9469/9768] Built VariableBound.Top.ArithDefs (35s)
+Γ£ö [9470/9768] Built UniformInK.Top.ArithTop (33s)
+Γ£ö [9471/9768] Built UniformInK.Top.ArithNat (36s)
+Γ£ö [9472/9768] Built VariableBound.Top.Correct (33s)
+Γ£ö [9473/9768] Built Coding.OccMore (30s)
+Γ£ö [9474/9768] Built UniformInK.Top.ArithMaster (42s)
+Γ£ö [9475/9768] Built VariableBound.Printed.VariablesA.Main (36s)
+Γ£ö [9476/9768] Built VariableBound.Cert.Top (35s)
+Γ£ö [9477/9768] Built GeneralPieces.Tied.Bound (34s)
+Γ£ö [9478/9768] Built Sat3Graph.Defs (31s)
+Γ£ö [9479/9768] Built StepSparsify.CertThCal (57s)
+Γ£ö [9480/9768] Built PiecesFromEightSquares.LemPieces (37s)
+Γ£ö [9481/9768] Built VariableBound.Top.Time (44s)
+Γ£ö [9482/9768] Built StepSparsify.CalNumbers (38s)
+Γ£ö [9483/9768] Built Complement.Sets (33s)
+Γ£ö [9484/9768] Built VariableBound.Paper.Rename.End (34s)
+Γ£ö [9485/9768] Built UniformInK.Top.Budget (42s)
+Γ£ö [9486/9768] Built VariableBound.Paper.Decide (35s)
+Γ£ö [9487/9768] Built SizeCircuit.Addition (33s)
+Γ£ö [9488/9768] Built SizeCircuit.Compare (34s)
+Γ£ö [9489/9768] Built SizeCircuit.Gamma (34s)
+Γ£ö [9490/9768] Built SplitCount.Leaf (32s)
+Γ£ö [9491/9768] Built Value.Joint (30s)
+Γ£ö [9492/9768] Built PrintedOrder.AddUp (33s)
+Γ£ö [9493/9768] Built FreeCode.Code (33s)
+Γ£ö [9494/9768] Built SplitSat.Sizes (34s)
+Γ£ö [9495/9768] Built SplitCount.StepOne (31s)
+Γ£ö [9496/9768] Built ThmCount.MEps (35s)
+Γ£ö [9497/9768] Built PiecesCounted.PadThen (35s)
+Γ£ö [9498/9768] Built SparsificationLemma.Mach.Walk (34s)
+Γ£ö [9499/9768] Built Enumerate.Defs (34s)
+Γ£ö [9500/9768] Built StepSparsify.WalkCount (33s)
+Γ£ö [9501/9768] Built VariableBound.Top.ArithPlan (35s)
+Γ£ö [9502/9768] Built Consequences.Defs (26s)
+Γ£ö [9503/9768] Built Coding.OccTests (29s)
+Γ£ö [9504/9768] Built VariableBound.Top.ArithNeed (38s)
+Γ£ö [9505/9768] Built GeneralPieces.Main (32s)
+Γ£ö [9506/9768] Built VariableBound.Top.ArithTop (37s)
+Γ£ö [9507/9768] Built Sat3Graph.Host (31s)
+Γ£ö [9508/9768] Built Sat3Graph.Split (28s)
+Γ£ö [9509/9768] Built PiecesCounted.Trimmed (53s)
+Γ£ö [9510/9768] Built StepSparsify.CalLeaves (30s)
+Γ£ö [9511/9768] Built VariableBound.Top.ArithNat (42s)
+Γ£ö [9512/9768] Built Sat3Graph.Cert (35s)
+Γ£ö [9513/9768] Built VariableBound.Paper.MainTheorem (30s)
+Γ£ö [9514/9768] Built Complement.Readers (33s)
+Γ£ö [9515/9768] Built VariableBound.Printed.ThmVariablesA (29s)
+Γ£ö [9516/9768] Built SparsificationLemma.Geo.Thr (30s)
+Γ£ö [9517/9768] Built VariableBound.Top.Budget (32s)
+Γ£ö [9518/9768] Built VariableBound.Printed.TiedDefs (31s)
+Γ£ö [9519/9768] Built SizeCircuit.Circuit (29s)
+Γ£ö [9520/9768] Built Value.End (26s)
+Γ£ö [9521/9768] Built SizeCircuit.Sized (31s)
+Γ£ö [9522/9768] Built SplitCount.Suffices (32s)
+Γ£ö [9523/9768] Built FreeCode.Reader (29s)
+Γ£ö [9524/9768] Built FreeCode.Behind (32s)
+Γ£ö [9525/9768] Built PiecesCounted.Padded (29s)
+Γ£ö [9526/9768] Built SparsificationLemma.Mach.Cert (31s)
+Γ£ö [9527/9768] Built Sat3Graph.Coloring (29s)
+Γ£ö [9528/9768] Built SplitSat.Walk (37s)
+Γ£ö [9529/9768] Built SizeCircuit.Cert (47s)
+Γ£ö [9530/9768] Built OccurM.Main (31s)
+Γ£ö [9531/9768] Built SparsificationLemma.Mach.Len (35s)
+Γ£ö [9532/9768] Built PiecesCounted.Assume (30s)
+Γ£ö [9533/9768] Built Suffices.Defs (32s)
+Γ£ö [9534/9768] Built StepSparsify.CalServes (30s)
+Γ£ö [9535/9768] Built VariableBound.Top.Arith (30s)
+Γ£ö [9536/9768] Built MinOfBounds.Main (29s)
+Γ£ö [9537/9768] Built Wrap.Main (29s)
+Γ£ö [9539/9768] Built Complement.Main (28s)
+Γ£ö [9540/9768] Built Complement.FromGamma (23s)
+Γ£ö [9541/9768] Built SparsificationLemma.Geo.Tau (28s)
+Γ£ö [9542/9768] Built VariableBound.Printed.Tied (28s)
+Γ£ö [9543/9768] Built SparsifyThenCount.Defs (26s)
+Γ£ö [9544/9768] Built Sat3Graph.Ask (25s)
+Γ£ö [9545/9768] Built SplitCount.Main (24s)
+Γ£ö [9546/9768] Built FreeCode.ReaderCert (29s)
+Γ£ö [9547/9768] Built SplitSat.Reader (24s)
+Γ£ö [9548/9768] Built SizeCircuit.Main (27s)
+Γ£ö [9549/9768] Built PiecesCounted.EightSquare (29s)
+Γ£ö [9550/9768] Built SparsificationLemma.Mach.Main (28s)
+Γ£ö [9551/9768] Built Suffices.Sizes (30s)
+Γ£ö [9552/9768] Built ThmCount.Main (25s)
+Γ£ö [9553/9768] Built Exits.AlgDefs (35s)
+Γ£ö [9554/9768] Built Suffices.Total (36s)
+Γ£ö [9555/9768] Built VariableBound.MainPrinted (30s)
+Γ£ö [9556/9768] Built PiecesCounted.Half (46s)
+Γ£ö [9557/9768] Built SparsificationLemma.Geo.S (36s)
+Γ£ö [9558/9768] Built SparsificationLemma.Geo.Eps (36s)
+Γ£ö [9559/9768] Built SparsifyThenCount.PlanUsedDefs (36s)
+Γ£ö [9560/9768] Built Sat3Graph.Sets (32s)
+Γ£ö [9561/9768] Built SparsifyThenCount.Correct (36s)
+Γ£ö [9562/9768] Built SparsifyThenCount.CorrectB (36s)
+Γ£ö [9563/9768] Built SparsifyThenCount.Tied (36s)
+Γ£ö [9564/9768] Built SparsifyThenCount.CertTop (36s)
+Γ£ö [9565/9768] Built Consequences.Sets (25s)
+Γ£ö [9566/9768] Built FreeCode.Brute (30s)
+Γ£ö [9567/9768] Built PrintedOrder.Counting (30s)
+Γ£ö [9568/9768] Built Sat3Graph.Dominating (38s)
+Γ£ö [9569/9768] Built Suffices.Loop (27s)
+Γ£ö [9570/9768] Built Exits.Level (28s)
+Γ£ö [9571/9768] Built Printed.Programs (29s)
+Γ£ö [9572/9768] Built Exits.Decides (29s)
+Γ£ö [9573/9768] Built Exits.Grouping (29s)
+Γ£ö [9574/9768] Built SparsificationLemma.TreeWalk.Walk (25s)
+Γ£ö [9575/9768] Built Enumerate.Enumeration (25s)
+Γ£ö [9576/9768] Built RecursionWithPieces.Defs (24s)
+Γ£ö [9577/9768] Built Consequences.Dom (22s)
+Γ£ö [9578/9768] Built SparsificationLemma.Mach.Full (28s)
+Γ£ö [9579/9768] Built SparsifyThenCount.CertBoth (27s)
+Γ£ö [9580/9768] Built Suffices.Main (21s)
+Γ£ö [9581/9768] Built Exits.Count (22s)
+Γ£ö [9582/9768] Built CountedRecursion.AnswersDefs (38s)
+Γ£ö [9583/9768] Built Consequences.Main (31s)
+Γ£ö [9584/9768] Built PairsToBound.Defs (34s)
+Γ£ö [9585/9768] Built ThreeSatOnTree.ThmEveryDelta (36s)
+Γ£ö [9586/9768] Built SparsifyThenCount.Main (32s)
+Γ£ö [9587/9768] Built RecursionWithPieces.Master (35s)
+Γ£ö [9588/9768] Built SparsificationLemma.Mach.LemSparsification (34s)
+Γ£ö [9589/9768] Built CountedRecursion.Answers (19s)
+Γ£ö [9590/9768] Built CountedRecursion.Numbers (19s)
+Γ£ö [9591/9768] Built ThreeSatPrinted.ThmEveryDelta (20s)
+Γ£ö [9592/9768] Built Printed.CodingDefs (62s)
+Γ£ö [9593/9768] Built ExplicitCost.EntryDefs (62s)
+Γ£ö [9594/9768] Built Printed.Close (62s)
+Γ£ö [9595/9768] Built Printed.HandOver (62s)
+Γ£ö [9596/9768] Built FromPrinted.CountDefs (62s)
+Γ£ö [9597/9768] Built FromPrinted.SatDefs (62s)
+Γ£ö [9598/9768] Built Printed.GroupingPoly (63s)
+Γ£ö [9599/9768] Built SparsificationLemma.Main (24s)
+Γ£ö [9601/9768] Built Enumerate.Named (26s)
+Γ£ö [9602/9768] Built SparsifyThenCount.PlanUsed (27s)
+Γ£ö [9603/9768] Built RecursionToBound.Defs (28s)
+Γ£ö [9604/9768] Built PairsToBound.Width (28s)
+Γ£ö [9605/9768] Built PairsToBound.Pairs (28s)
+Γ£ö [9606/9768] Built PairsToBound.Arith (28s)
+Γ£ö [9607/9768] Built CountedRecursion.Within (18s)
+Γ£ö [9608/9768] Built CountedRecursion.PolyRules (18s)
+Γ£ö [9609/9768] Built SplitSat.Procedure (41s)
+Γ£ö [9610/9768] Built CountedRecursion.GridProcedures (44s)
+Γ£ö [9611/9768] Built GivenStatement (45s)
+Γ£ö [9612/9768] Built FromPrinted.GraphDefs (45s)
+Γ£ö [9613/9768] Built ExplicitCost.SameRuns (46s)
+Γ£ö [9614/9768] Built ExplicitCost.GroupingDefs (46s)
+Γ£ö [9615/9768] Built Printed.GroupingProcs (46s)
+Γ£ö [9616/9768] Built Printed.LevelPoly (46s)
+Γ£ö [9617/9768] Built Printed.Coding (46s)
+Γ£ö [9618/9768] Built ThmVariables.Defs (45s)
+Γ£ö [9619/9768] Built RecursionWithPieces.Main (46s)
+Γ£ö [9620/9768] Built Exits.End (47s)
+Γ£ö [9621/9768] Built RecursionToBound.Tree (47s)
+Γ£ö [9622/9768] Built RecursionToBound.Cert.Numbers (43s)
+Γ£ö [9623/9768] Built PairsToBound.Exhaust (49s)
+Γ£ö [9624/9768] Built FixedWidthSteps.RouteDefs (51s)
+Γ£ö [9625/9768] Built MainRoute.Defs (51s)
+Γ£ö [9626/9768] Built PairsToBound.FrontEnd (51s)
+Γ£ö [9627/9768] Built ExplicitCost.Poly (64s)
+Γ£ö [9628/9768] Built RecursionToBound.Numbers (54s)
+Γ£ö [9629/9768] Built Sat3Graph.Main (26s)
+Γ£ö [9630/9768] Built SplitSat.Main (29s)
+Γ£ö [9631/9768] Built CountedToPadded.TablesValue (27s)
+Γ£ö [9632/9768] Built CountedRecursion.SolverDefs (28s)
+Γ£ö [9633/9768] Built CountedRecursion.Brute (28s)
+Γ£ö [9634/9768] Built Printed.Achievable (29s)
+Γ£ö [9635/9768] Built CountedRecursion.PolyLists (32s)
+Γ£ö [9636/9768] Built RecursionWithPieces.Forms (29s)
+Γ£ö [9637/9768] Built Coding.SetForm (30s)
+Γ£ö [9639/9768] Built RecursionToBound.Guard (35s)
+Γ£ö [9640/9768] Built RecursionToBound.Correct (40s)
+Γ£ö [9641/9768] Built MainRoute.GeneralDefs (42s)
+Γ£ö [9642/9768] Built FixedWidthSteps.Hypothesis (42s)
+Γ£ö [9643/9768] Built FixedWidthSteps.Small (43s)
+Γ£ö [9644/9768] Built FixedWidthSteps.Numbers (46s)
+Γ£ö [9645/9768] Built PairsToBound.Main (42s)
+Γ£ö [9646/9768] Built FixedWidthSteps.Sentence (48s)
+Γ£ö [9647/9768] Built MainRoute.EveryMachine (48s)
+Γ£ö [9648/9768] Built CountedToPadded.Main (33s)
+Γ£ö [9649/9768] Built PrintedOrder.Deciding (38s)
+Γ£ö [9650/9768] Built FreeCode.Tied (38s)
+Γ£ö [9651/9768] Built ThmVariables.Bound (45s)
+Γ£ö [9652/9768] Built RecursionToBound.Cert.Thresholds (62s)
+Γ£ö [9653/9768] Built CountedRecursion.RecursionDefs (42s)
+Γ£ö [9654/9768] Built Printed.LevelNetworks (40s)
+Γ£ö [9655/9768] Built CountedRecursion.SolverStages (50s)
+Γ£ö [9656/9768] Built Printed.GroupingEntry (44s)
+Γ£ö [9657/9768] Built ThmCount.Remark (29s)
+Γ£ö [9658/9768] Built RecursionToBound.OneOutput (57s)
+Γ£ö [9659/9768] Built PrintedOrder.Close (30s)
+Γ£ö [9660/9768] Built Printed.Count (40s)
+Γ£ö [9661/9768] Built NamesInOrder.Defs (35s)
+Γ£ö [9662/9768] Built MainRoute.General (36s)
+Γ£ö [9663/9768] Built CountedRecursion.PolyQueries (48s)
+Γ£ö [9664/9768] Built FreeCode.Main (36s)
+Γ£ö [9665/9768] Built MainRoute.GeneralInM (42s)
+Γ£ö [9666/9768] Built FixedWidthSteps.Absorb (44s)
+Γ£ö [9667/9768] Built ThmVariables.PartA (37s)
+Γ£ö [9668/9768] Built ExplicitCost.GroupingPoly (88s)
+Γ£ö [9669/9768] Built CountedRecursion.SquareGrid (35s)
+Γ£ö [9670/9768] Built CountedRecursion.CrudeBounds (39s)
+Γ£ö [9671/9768] Built CountedRecursion.LevelNumbers (39s)
+Γ£ö [9672/9768] Built RecursionToBound.Cert.Exponent (41s)
+Γ£ö [9673/9768] Built CountedRecursion.EndBounds (41s)
+Γ£ö [9674/9768] Built CountedInstanceStatement (37s)
+Γ£ö [9676/9768] Built ExplicitCost.Cost (37s)
+Γ£ö [9677/9768] Built ExplicitCost.GroupingNumbers (38s)
+Γ£ö [9678/9768] Built Printed.Proof (39s)
+Γ£ö [9679/9768] Built Printed.GroupingRun (42s)
+Γ£ö [9680/9768] Built Printed.LevelCost (48s)
+Γ£ö [9681/9768] Built NamesInOrder.General (36s)
+Γ£ö [9682/9768] Built NamesInOrder.Arith (37s)
+Γ£ö [9683/9768] Built CountedRecursion.PolySolverData (35s)
+Γ£ö [9684/9768] Built ThmVariables.EveryMachine (33s)
+Γ£ö [9685/9768] Built CountedRecursion.PolyProcedure (35s)
+Γ£ö [9686/9768] Built FixedWidthSteps.Choice (34s)
+Γ£ö [9687/9768] Built RecursionToBound.Exponent (56s)
+Γ£ö [9688/9768] Built CountedRecursion.GridLemmas (33s)
+Γ£ö [9689/9768] Built CountedRecursion.CliqueReads (35s)
+Γ£ö [9690/9768] Built RecursionToBound.Cert.Top (32s)
+Γ£ö [9691/9768] Built CountedRoute.Defs (32s)
+Γ£ö [9692/9768] Built CountedRecursion.ChainLabel (35s)
+Γ£ö [9693/9768] Built CountedRecursion.EndPlugged (33s)
+Γ£ö [9694/9768] Built CountedRecursion.EndSolves (33s)
+Γ£ö [9695/9768] Built CountedInstance.Pairs (35s)
+Γ£ö [9696/9768] Built ExplicitCost.GroupingSearch (31s)
+Γ£ö [9697/9768] Built Printed.Grouping (27s)
+Γ£ö [9698/9768] Built Printed.LevelSentences (29s)
+Γ£ö [9699/9768] Built CountedRecursion.PolySolver (24s)
+Γ£ö [9700/9768] Built CountedRecursion.EndCounted (23s)
+Γ£ö [9701/9768] Built CountedRecursion.PatternPsi (26s)
+Γ£ö [9702/9768] Built RecursionToBound.End (29s)
+Γ£ö [9703/9768] Built CountedRecursion.Base (25s)
+Γ£ö [9704/9768] Built CountedRecursion.CallParts (25s)
+Γ£ö [9705/9768] Built CountedRecursion.SolverPattern (26s)
+Γ£ö [9706/9768] Built CountedRecursion.Chain (23s)
+Γ£ö [9707/9768] Built ExplicitCost.GroupingCall (21s)
+Γ£ö [9708/9768] Built Printed.LevelFrom (18s)
+Γ£ö [9709/9768] Built CountedRecursion.PolyEnd (17s)
+Γ£ö [9710/9768] Built CountedRecursion.Expansion (29s)
+Γ£ö [9711/9768] Built CountedRecursion.PatternValues (29s)
+Γ£ö [9712/9768] Built CountedRecursion.CaseTwo (29s)
+Γ£ö [9713/9768] Built CountedRecursion.Totals (29s)
+Γ£ö [9714/9768] Built RecursionToBound.Main (34s)
+Γ£ö [9715/9768] Built Printed.End (36s)
+Γ£ö [9716/9768] Built CountedRecursion.PolyAll (34s)
+Γ£ö [9717/9768] Built Given.Networks (37s)
+Γ£ö [9718/9768] Built CountedRecursion.SolverCall (41s)
+Γ£ö [9719/9768] Built CountedRecursion.Meets (42s)
+Γ£ö [9720/9768] Built ExplicitCost.GroupingLemma (39s)
+Γ£ö [9721/9768] Built CountedRecursion.ParentSize (44s)
+Γ£ö [9722/9768] Built CountedRecursion.CallLemma (44s)
+Γ£ö [9723/9768] Built CountedRecursion.TotalRoom (42s)
+Γ£ö [9724/9768] Built CountedRecursion.LevelBound (42s)
+Γ£ö [9725/9768] Built CountedRecursion.LabelCrude (26s)
+Γ£ö [9726/9768] Built CountedRecursion.PatternIs (26s)
+Γ£ö [9727/9768] Built FixedWidthSteps.Main (23s)
+Γ£ö [9728/9768] Built ThmVariables.Main (23s)
+Γ£ö [9729/9768] Built MainRoute.GeneralMain (23s)
+Γ£ö [9730/9768] Built FromPrinted.Core (23s)
+Γ£ö [9731/9768] Built FromPrinted.Count (23s)
+Γ£ö [9732/9768] Built CountedRecursion.SolverRoom (25s)
+Γ£ö [9733/9768] Built CountedRecursion.CallFacts (22s)
+Γ£ö [9734/9768] Built CountedRecursion.RoomWithin (25s)
+Γ£ö [9735/9768] Built Given.Level (29s)
+Γ£ö [9736/9768] Built CountedRecursion.ParentNumbers (20s)
+Γ£ö [9737/9768] Built NamesInOrder.Chain (21s)
+Γ£ö [9738/9768] Built CountedRecursion.CountBase (34s)
+Γ£ö [9739/9768] Built CountedRecursion.CountStep (34s)
+Γ£ö [9740/9768] Built FromPrinted.Sets (23s)
+Γ£ö [9741/9768] Built FromPrinted.FreeCode (25s)
+Γ£ö [9742/9768] Built FromPrinted.SplitSat (25s)
+Γ£ö [9743/9768] Built FromPrinted.Sat3Graph (25s)
+Γ£ö [9744/9768] Built CountedRecursion.ChildIsGood (22s)
+Γ£ö [9745/9768] Built CountedRecursion.ProcedureCost (22s)
+Γ£ö [9746/9768] Built CountedRecursion.SolverStep (23s)
+Γ£ö [9747/9768] Built Given.End (21s)
+Γ£ö [9749/9768] Built CountedRecursion.RowWeightRun (19s)
+Γ£ö [9750/9768] Built NamesInOrder.Main (17s)
+Γ£ö [9751/9768] Built CountedRecursion.TotalCount (18s)
+Γ£ö [9752/9768] Built FromPrinted.Verifier (13s)
+Γ£ö [9753/9768] Built FromPrinted.Dom (15s)
+Γ£ö [9754/9768] Built CountedRecursion.RowPairRun (12s)
+Γ£ö [9755/9768] Built FromPrinted.Circuits (11s)
+Γ£ö [9757/9768] Built CountedRecursion.RowFactorRun (11s)
+Γ£ö [9758/9768] Built CountedRecursion.BothNetworks (11s)
+Γ£ö [9759/9768] Built CountedRecursion.Main (10s)
+Γ£ö [9761/9768] Built CountedInstance.Main (10s)
+Γ£ö [9763/9768] Built CountedRoute.Main (10s)
+Γ£ö [9765/9768] Built Solution (20s)
+Γ£ö [9767/9768] Built PaperIndex (19s)
+Build completed successfully (9768 jobs).
+=== END build exit=0 seconds=2136
+=== START print-axioms 2026-11-28T17:26:13.4737373-05:00
+'MainResults.ethIsFalse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MainResults.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== END print-axioms exit=0 seconds=27
+=== ALL DONE 2026-11-28T17:26:40.8506762-05:00

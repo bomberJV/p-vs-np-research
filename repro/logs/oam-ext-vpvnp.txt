@@ -1,0 +1,7 @@
+ROOT=OAI.Computability.VPVNP.ClassSeparation modules=3189
+EXTERNAL_NON_MATHLIB=Complexity.Computability.Circuit.Arithmetic.Determinant,Complexity.Computability.Circuit.Arithmetic.Permanent,Complexity.Computability.Circuit.Arithmetic.VNP,Complexity.Computability.Circuit.Arithmetic.VP,Complexity.Foundations.Data.Nat.PolynomialBound.Closure,Cslib.Foundations.Data.Nat.PolynomialBound,Lean.Elab.Tactic.Omega,Lemmata.FockCircuits.BasisAction,Lemmata.FockCircuits.Duality,Lemmata.FockCircuits.FiniteIdentity,Lemmata.FockCircuits.PartitionAnalysis,Lemmata.FockCircuits.SignedKernel,Std
+HIT [partial] count=4
+   OAI.Computability.VPVNP.CompressorRefreshEmitter:10: partial history, every term, the coefficient interpretation, and the live
+   OAI.Computability.VPVNP.LiveVirtualPairDescriptorExecution:43: partial branches before the scalar algebra and the virtual pair are chosen. -/
+   OAI.Computability.VPVNP.PairSimulationRouteRange:68: Partial keep off mask width i.val test c q  ? d,
+   OAI.Computability.VPVNP.PairSimulationRouteRange:73: Partial keep off mask width n test c d := by

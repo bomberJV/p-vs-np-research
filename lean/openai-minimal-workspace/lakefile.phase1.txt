@@ -1,0 +1,25 @@
+import Lake
+open Lake DSL
+
+/-!
+Minimal workspace for rebuilding selected proofs from OpenAI's `openai/math` repository
+(clone in ../oam at commit 3344da59991ed94f9ba711217b29c1d760badfa6). Written by Claude, 2026-11-28.
+
+Same toolchain (lean-toolchain: v4.34.1), same Mathlib commit and same `autoImplicit` option as
+../oam/lean/lakefile.lean. The Lean sources are read in place from ../oam/lean; nothing is copied.
+What differs from OpenAI's own lakefile: only the packages the target modules import are required,
+so the 30-odd unrelated third-party packages are not cloned.
+-/
+
+package oab where
+  fixedToolchain := true
+  leanOptions := #[⟨`autoImplicit, false⟩]
+
+require mathlib from git
+  "https://github.com/leanprover-community/mathlib4.git" @ "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+lean_lib OAI where
+  srcDir := "../oam/lean"
+
+lean_lib ComparatorChallenges where
+  srcDir := "../oam/lean"

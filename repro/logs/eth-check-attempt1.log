@@ -1,0 +1,3 @@
+﻿=== CHECK RUN 2026-11-28T17:27:05.1732875-05:00 commit db8472ee0fe3ebea21765160a6e3a04f5eaba4c5
+MODULES=1050
+=== ABANDONED 2026-11-28T19:54:00.1289748-05:00: stopped by Claude after no chunk finished. One leanchecker argument per module; no olean had been read (0 bytes read, ~1.9e8 file-metadata calls per process). Superseded by run-check2.ps1.

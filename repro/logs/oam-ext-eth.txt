@@ -1,0 +1,9 @@
+ROOT=OAI.Algorithms.SubexponentialSAT.Main modules=3091
+EXTERNAL_NON_MATHLIB=Lean.Elab.Tactic.Omega
+HIT [opaque] count=8
+   OAI.Algorithms.SubexponentialSAT.SqrtLog.LeafHeadSetupProgramFootprint:7: opaque tapes. The certificate covers every instruction, including calls. -/
+   OAI.Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedReadyCollector:11: opaque carried tapes may have arbitrary length. -/
+   OAI.Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedRecoveryQuery:59: opaque queryRecovery (hv : q.Valid)
+   OAI.Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedRecoveryWitness:178: opaque rawRecovery (hv : q.Valid)
+   OAI.Algorithms.SubexponentialSAT.SqrtLog.LeafProgramPreparedRecoveryWitness:198: opaque fixedRecovery (hv : q.Valid)
+   OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.HashMarkedReturn:20: opaque so unrelated proofs do not reduce the full finite instruction table. -/

@@ -1,0 +1,29 @@
+﻿=== CHECK RUN 2026-11-28T18:21:47.0457786-05:00 project vp-vnp commit db8472ee0fe3ebea21765160a6e3a04f5eaba4c5
+MODULES=323
+REPLAY chunk=0 modules=41 exit=1
+  stderr: leanchecker found a problem in Paper.UniversalSteps
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\CategoryTheory\Functor\Trifunctor.olean'
+REPLAY chunk=1 modules=41 exit=1
+  stderr: leanchecker found a problem in Solution
+  stderr: uncaught exception: object file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\RingTheory\Polynomial\Content.olean' of module Mathlib.RingTheory.Polynomial.Content does not exist
+REPLAY chunk=2 modules=41 exit=1
+  stderr: leanchecker found a problem in Statement
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\Order\Category\BddOrd.olean'
+REPLAY chunk=3 modules=40 exit=1
+  stderr: leanchecker found a problem in Paper.Toolkit
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\Algebra\Algebra\NonUnitalSubalgebra.olean'
+REPLAY chunk=4 modules=40 exit=1
+  stderr: leanchecker found a problem in Paper.Tower
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\CategoryTheory\Monad\Basic.olean'
+REPLAY chunk=5 modules=40 exit=1
+  stderr: leanchecker found a problem in Paper
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\Algebra\Algebra\Subalgebra\Lattice.olean'
+REPLAY chunk=6 modules=40 exit=1
+  stderr: leanchecker found a problem in Paper.Tree
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\Algebra\Algebra\Subalgebra\Basic.olean'
+REPLAY chunk=7 modules=40 exit=1
+  stderr: leanchecker found a problem in Paper.Universal
+  stderr: uncaught exception: failed to read file '%USERPROFILE%\pnp-lean\fm\vp-vnp\.lake\packages\mathlib\.lake\build\lib\lean\Mathlib\Algebra\Algebra\Subalgebra\Lattice.olean.private'
+=== END replay seconds=5519
+=== CHECK DONE 2026-11-28T19:53:45.9824176-05:00
+=== ABANDONED 2026-11-28T19:54:00.1289748-05:00: stopped by Claude after no chunk finished. One leanchecker argument per module; no olean had been read (0 bytes read, ~1.9e8 file-metadata calls per process). Superseded by run-check2.ps1.
