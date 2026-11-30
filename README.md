@@ -24,12 +24,13 @@ In October and November 2026 Anthropic and OpenAI each published AI-written, Lea
 | --- | --- | --- | --- | --- |
 | Anthropic, ETH | `anthropics/formal-math` at `db8472e`, Lean 4.33.1 | 9,768 jobs, exit 0 | `propext`, `Classical.choice`, `Quot.sound` | Passed, 1,050 modules |
 | Anthropic, VP ≠ VNP | same commit | 9,032 jobs, exit 0 | same three | Passed, 323 modules |
-| OpenAI, ETH | `openai/math` at `3344da5`, Lean 4.34.1 | 12,014 jobs, exit 0 | same three | No verdict |
-| OpenAI, VP ≠ VNP | same commit | 12,173 jobs, exit 0 | same three | No verdict |
+| OpenAI, ETH | `openai/math` at `3344da5`, Lean 4.34.1 | 12,014 jobs, exit 0 | same three | Passed, 3,091 modules |
+| OpenAI, VP ≠ VNP | same commit | 12,173 jobs, exit 0 | same three | Passed, 3,247 modules |
+
+The OpenAI replays needed two attempts. The first was cut off when the laptop restarted on 29 November; its logs are in [`repro/logs/attempt1-interrupted/`](repro/logs/attempt1-interrupted/). In the second, the VP ≠ VNP replay exited 0 at 19:49 on 29 November after about 4.9 hours, and the ETH replay exited 0 at 05:12 on 30 November after about 14.2 hours. The VP ≠ VNP count includes the 58 modules of the three patched third-party packages.
 
 "Rebuilt" means that Lean accepted the proofs on a second machine. It does not mean the results are verified:
 
-- **The OpenAI replays gave no verdict.** They started at 01:53 on 29 November and the laptop restarted at 09:20 before the script recorded an exit code for either. The ETH replay was cut off with about 2,290 of 3,091 modules listed. The VP ≠ VNP replay had listed all 3,247 modules and ended, but a listed module with no recorded exit code is not a pass.
 - **Same kernel.** The replays use the Lean kernel that compiled the files. No independent kernel has run, and neither lab's Comparator check has run here, because both need Linux tools.
 - **Precompiled Mathlib.** Mathlib came from the build cache and was not rebuilt.
 - **Statements read by one reader.** Nothing mechanical confirms that the Lean statements say what the papers say. Claude read the statement files and found no loophole.
