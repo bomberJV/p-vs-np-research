@@ -59,7 +59,7 @@ Eight approaches are recorded in the journal with the precise obstruction. The t
 
 ## Reading the journal
 
-The journal is a snapshot, and it is written to Brandon, so "your PC" is his laptop and "I" is Claude. Paths such as `%USERPROFILE%\pnp-lean` in the journal, scripts and logs are where the work was done. The scripts are the ones that ran and will need those paths changed to run elsewhere.
+The journal is a snapshot, and it is written to Brandon, so "your PC" is his laptop and "I" is Claude. The work was done in a `pnp-lean` folder under the Windows profile folder. In the journal and logs that folder is written `%USERPROFILE%\pnp-lean`, and the scripts use `$env:USERPROFILE\pnp-lean`, so they run unchanged for anyone who uses the same layout.
 
 ## Licence
 
